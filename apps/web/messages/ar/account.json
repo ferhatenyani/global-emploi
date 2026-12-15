@@ -1,0 +1,345 @@
+{
+  "chrome": {
+    "brandAriaLabel": "GlobalEmploi — الرئيسية",
+    "search": {
+      "placeholder": "المسمى، الشركة، المدينة…",
+      "mobilePlaceholder": "ابحث عن وظيفة…",
+      "ariaLabel": "ابحث عن وظيفة",
+      "openAriaLabel": "بحث",
+      "closeAriaLabel": "إغلاق البحث"
+    },
+    "nav": {
+      "jobs": "الوظائف",
+      "saved": "المحفوظات",
+      "notifications": "الإشعارات",
+      "profile": "الملف الشخصي",
+      "settings": "الإعدادات",
+      "logout": "تسجيل الخروج"
+    },
+    "mobileNav": {
+      "jobs": "الوظائف",
+      "saved": "المحفوظات",
+      "notifications": "الإشعارات",
+      "profile": "الملف الشخصي"
+    },
+    "userMenu": {
+      "openAriaLabel": "فتح قائمة المستخدم",
+      "profile": "الملف الشخصي",
+      "settings": "الإعدادات",
+      "logout": "تسجيل الخروج",
+      "language": "اللغة"
+    },
+    "bell": {
+      "ariaLabelWithCount": "{count, plural, zero {الإشعارات (لا شيء غير مقروء)} one {الإشعارات (# غير مقروء)} two {الإشعارات (# غير مقروءَين)} few {الإشعارات (# غير مقروءة)} many {الإشعارات (# غير مقروءًا)} other {الإشعارات (# غير مقروء)}}",
+      "ariaLabel": "الإشعارات"
+    },
+    "logout": {
+      "toastTitle": "تم تسجيل خروجك",
+      "toastDescription": "نلتقي قريبًا على GlobalEmploi."
+    }
+  },
+  "stickySaveBar": {
+    "regionLabel": "تغييرات غير محفوظة",
+    "message": "تغييرات غير محفوظة",
+    "shortMessage": "تغييرات",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "unsavedChangesWarning": "لديك تغييرات غير محفوظة."
+  },
+  "error": {
+    "title": "واجهت هذه الصفحة مشكلة.",
+    "description": "حدث خطأ غير متوقع أثناء التحميل. أعد المحاولة، أو عد إلى الوظائف واستأنف تصفحك.",
+    "retry": "إعادة المحاولة",
+    "backToJobs": "العودة إلى الوظائف",
+    "technicalDetails": "تفاصيل تقنية",
+    "unknownError": "خطأ غير معروف"
+  },
+  "loading": {
+    "srLabel": "جارٍ التحميل"
+  },
+  "saved": {
+    "eyebrow": "اختيارك",
+    "title": "الوظائف المحفوظة",
+    "loadingCount": "جارٍ التحميل…",
+    "emptyCount": "لا توجد وظائف محفوظة حاليًا",
+    "count": "{count, plural, zero {لا وظائف محفوظة} one {<b>#</b> وظيفة محفوظة} two {<b>#</b> وظيفتان محفوظتان} few {<b>#</b> وظائف محفوظة} many {<b>#</b> وظيفة محفوظة} other {<b>#</b> وظيفة محفوظة}}",
+    "sortLabel": "الترتيب",
+    "sort": {
+      "recent": "الأحدث",
+      "oldest": "الأقدم"
+    },
+    "errorTitle": "خطأ",
+    "loadError": "تعذر تحميل الوظائف المحفوظة.",
+    "retry": "إعادة المحاولة",
+    "emptyTitle": "لا توجد وظائف محفوظة بعد",
+    "emptyDescription": "انقر على أيقونة الإشارة المرجعية في أي وظيفة تهمك لتجدها هنا. يمكنك مقارنتها والتقدم إليها لاحقًا.",
+    "browseJobs": "تصفح الوظائف",
+    "removeToastTitle": "تمت إزالة الوظيفة",
+    "undo": "تراجع",
+    "restoreErrorTitle": "خطأ",
+    "restoreErrorDescription": "تعذر استعادة الوظيفة.",
+    "removeErrorTitle": "خطأ",
+    "removeErrorDescription": "تعذر إزالة الوظيفة."
+  },
+  "notifications": {
+    "list": {
+      "title": "الإشعارات",
+      "subtitle": "تظهر تنبيهاتك عبر البريد الإلكتروني هنا.",
+      "loadSessionError": "تعذر تحميل جلستك.",
+      "genericLoadError": "حدث خطأ أثناء التحميل.",
+      "markAllRead": "وضع علامة مقروء على الكل",
+      "markAllReadToastTitle": "تم وضع علامة مقروء على الإشعارات",
+      "actionImpossibleTitle": "تعذر تنفيذ الإجراء",
+      "markReadAriaLabel": "وضع علامة مقروء",
+      "tabs": {
+        "all": "الكل",
+        "unread": "غير المقروءة",
+        "email": "البريد الإلكتروني"
+      },
+      "buckets": {
+        "today": "اليوم",
+        "yesterday": "أمس",
+        "thisWeek": "هذا الأسبوع",
+        "older": "أقدم"
+      },
+      "channelEmail": "البريد الإلكتروني",
+      "matchesProfile": "يطابق ملفك الشخصي",
+      "matchesProfileWithPreview": "يطابق ملفك الشخصي · {preview}",
+      "rowAriaLabel": "{headline}. {status}. {time}.",
+      "errorTitle": "تعذر تحميل الإشعارات",
+      "retry": "إعادة المحاولة",
+      "emptyFilteredTitle": "لا توجد إشعارات في هذا التصفية",
+      "emptyTitle": "لا توجد إشعارات بعد",
+      "emptyFilteredDescription": "غيّر التصفية أو عد لاحقًا. ستظهر التنبيهات الجديدة هنا بمجرد إرسالها.",
+      "emptyDescription": "اضبط تفضيلات الإشعارات لتصلك تنبيهات عبر البريد الإلكتروني حال ظهور وظيفة تطابق ملفك.",
+      "viewAll": "عرض كل الإشعارات",
+      "configure": "الإعداد"
+    },
+    "relativeTime": {
+      "justNow": "الآن",
+      "oneMinute": "منذ دقيقة",
+      "minutes": "منذ {count} د",
+      "hours": "منذ {count} س",
+      "days": "منذ {count} ي"
+    },
+    "status": {
+      "read": "مقروءة",
+      "sent": "مُرسَلة",
+      "queued": "قيد الإرسال",
+      "failed": "فشل"
+    }
+  },
+  "settings": {
+    "notifications": {
+      "eyebrow": "الإعدادات",
+      "title": "الإشعارات",
+      "badgeActive": "مفعّلة",
+      "badgeInactive": "معطّلة",
+      "summaryNone": "لم يتم تفعيل أي إشعارات",
+      "summaryEmail": "الإشعارات عبر البريد الإلكتروني",
+      "channelCardTitle": "القناة",
+      "channelCardDescription": "نرسل إليك تنبيهًا عبر البريد الإلكتروني حال ظهور وظيفة جديدة تطابق ملفك.",
+      "emailLabel": "البريد الإلكتروني",
+      "toggleEmailAriaLabel": "تفعيل الإشعارات عبر البريد الإلكتروني",
+      "changeEmail": "تعديل عنوان البريد الإلكتروني",
+      "savedToastTitle": "تم حفظ التفضيلات",
+      "saveErrorTitle": "فشل الحفظ"
+    }
+  },
+  "profile": {
+    "tabs": {
+      "profile": "الملف الشخصي",
+      "account": "الحساب"
+    },
+    "header": {
+      "activeBadge": "نشط"
+    },
+    "personal": {
+      "title": "المعلومات الشخصية",
+      "description": "ستظهر هذه المعلومات في ملفك الشخصي.",
+      "firstName": "الاسم",
+      "lastName": "اللقب",
+      "email": "البريد الإلكتروني",
+      "emailHelp": "لتعديل عنوان بريدك الإلكتروني، <a>تواصل مع الدعم</a>."
+    },
+    "domain": {
+      "title": "المجال",
+      "description": "المجال الذي تبحث فيه.",
+      "fieldLabel": "المجال المهني"
+    },
+    "locations": {
+      "title": "المواقع",
+      "description": "المدن التي تودّ العمل فيها."
+    },
+    "save": {
+      "successTitle": "تم حفظ الملف الشخصي",
+      "successDescription": "تم تحديث معلوماتك.",
+      "errorTitle": "فشل",
+      "errorFallback": "تعذر الحفظ."
+    },
+    "security": {
+      "title": "الأمان",
+      "description": "كلمة المرور والوصول إلى الحساب.",
+      "changePassword": "تغيير كلمة المرور"
+    },
+    "passwordModal": {
+      "title": "تغيير كلمة المرور",
+      "description": "أدخل كلمة المرور الحالية واختر واحدة جديدة.",
+      "cancel": "إلغاء",
+      "submit": "تحديث",
+      "currentLabel": "كلمة المرور الحالية",
+      "newLabel": "كلمة المرور الجديدة",
+      "newHelp": "ثمانية أحرف على الأقل.",
+      "confirmLabel": "تأكيد كلمة المرور الجديدة",
+      "successTitle": "تم تحديث كلمة المرور",
+      "successDescription": "يمكنك تسجيل الدخول بكلمة المرور الجديدة.",
+      "errorMinLength": "يجب أن تحتوي كلمة المرور الجديدة على 8 أحرف على الأقل.",
+      "errorMismatch": "كلمتا المرور غير متطابقتين.",
+      "errorFallback": "فشل التحديث."
+    },
+    "dangerZone": {
+      "title": "منطقة خطرة",
+      "description": "حذف الحساب نهائي. ستُمحى الوظائف المحفوظة والإشعارات والتفضيلات.",
+      "deleteAccount": "حذف الحساب"
+    },
+    "deleteModal": {
+      "title": "حذف الحساب",
+      "description": "هذا الإجراء لا رجعة فيه. للتأكيد، اكتب حذف.",
+      "cancel": "إلغاء",
+      "submit": "حذف نهائي",
+      "confirmLabel": "اكتب حذف للتأكيد",
+      "confirmPlaceholder": "حذف",
+      "confirmKeyword": "حذف",
+      "errorConfirmRequired": "يرجى كتابة حذف للتأكيد.",
+      "errorFallback": "تعذر الحذف.",
+      "genericFailure": "تعذر حذف الحساب.",
+      "successTitle": "تم حذف الحساب",
+      "successDescription": "تم محو بياناتك."
+    }
+  },
+  "profileFields": {
+    "domains": {
+      "tech": { "label": "التطوير", "description": "ويب، جوّال، بيانات، DevOps" },
+      "design": { "label": "التصميم", "description": "المنتج، تجربة المستخدم، الهوية" },
+      "marketing": { "label": "التسويق", "description": "النمو، المحتوى، SEO" },
+      "sales": { "label": "المبيعات", "description": "إدارة الحسابات، SDR، تطوير الأعمال" },
+      "finance": { "label": "المالية", "description": "المراقبة، التدقيق، التحليل" },
+      "healthcare": { "label": "الصحة", "description": "الرعاية، الطبي، شبه الطبي" },
+      "education": { "label": "التعليم", "description": "التدريس، التكوين" },
+      "logistics": { "label": "اللوجستيات", "description": "سلسلة الإمداد، النقل" },
+      "customer_service": { "label": "دعم العملاء", "description": "الخط الساخن، خدمة ما بعد البيع" },
+      "hr": { "label": "الموارد البشرية", "description": "التوظيف، الرواتب، الموارد البشرية" },
+      "legal": { "label": "القانون", "description": "القانون، الامتثال، العقود" },
+      "other": { "label": "أخرى", "description": "مجال غير مدرج" }
+    },
+    "cities": {
+      "Télétravail": "عن بُعد",
+      "Alger": "الجزائر",
+      "Oran": "وهران",
+      "Constantine": "قسنطينة",
+      "Annaba": "عنابة",
+      "Sétif": "سطيف",
+      "Paris": "باريس",
+      "Lyon": "ليون",
+      "Marseille": "مرسيليا",
+      "Bruxelles": "بروكسل",
+      "Londres": "لندن",
+      "Berlin": "برلين",
+      "Madrid": "مدريد",
+      "Montréal": "مونتريال",
+      "Toronto": "تورنتو",
+      "Autre": "أخرى"
+    },
+    "languages": {
+      "fr": "الفرنسية",
+      "en": "الإنجليزية",
+      "es": "الإسبانية",
+      "de": "الألمانية",
+      "ar": "العربية"
+    },
+    "countries": {
+      "DZ": "الجزائر",
+      "MA": "المغرب",
+      "TN": "تونس",
+      "FR": "فرنسا",
+      "BE": "بلجيكا",
+      "CH": "سويسرا",
+      "DE": "ألمانيا",
+      "ES": "إسبانيا",
+      "IT": "إيطاليا",
+      "PT": "البرتغال",
+      "NL": "هولندا",
+      "GB": "المملكة المتحدة",
+      "IE": "أيرلندا",
+      "CA": "كندا",
+      "US": "الولايات المتحدة",
+      "AE": "الإمارات العربية المتحدة",
+      "SA": "المملكة العربية السعودية",
+      "QA": "قطر",
+      "EG": "مصر",
+      "SN": "السنغال",
+      "CI": "ساحل العاج",
+      "ML": "مالي"
+    },
+    "contracts": {
+      "full_time": "دوام كامل",
+      "part_time": "دوام جزئي",
+      "contract": "عمل حر / مهمة",
+      "alternance": "تدريب / تناوب",
+      "temporary": "مؤقت",
+      "other": "أخرى"
+    },
+    "availability": {
+      "immediate": "فورية",
+      "one_month": "خلال شهر",
+      "three_months": "خلال 3 أشهر",
+      "no_rush": "لا يوجد استعجال"
+    }
+  },
+  "onboarding": {
+    "brand": "GlobalEmploi",
+    "stepBadge": "{step} / {total}",
+    "progressAriaLabel": "تقدم الإعداد: الخطوة {step} من {total}",
+    "skip": "لاحقًا",
+    "back": "السابق",
+    "continue": "متابعة",
+    "finish": "إنهاء",
+    "steps": {
+      "domain": {
+        "eyebrow": "الخطوة 1 من 4",
+        "title": "ما هو مجالك؟",
+        "subtitle": "نقوم بتخصيص الوظائف وفقًا لملفك.",
+        "radiogroupLabel": "المجال المهني"
+      },
+      "country": {
+        "eyebrow": "الخطوة 2 من 4",
+        "title": "أين تقيم؟",
+        "subtitle": "يصبح هذا البلد المرشّح الافتراضي في قائمة الوظائف.",
+        "countryLabel": "بلد الإقامة",
+        "radiogroupLabel": "بلد الإقامة"
+      },
+      "location": {
+        "eyebrow": "الخطوة 3 من 4",
+        "title": "أين تبحث؟",
+        "subtitle": "اختر المدن التي تهمّك.",
+        "citiesLabel": "المدن",
+        "citiesCount": "{count, plural, zero {لا شيء مختار} one {مختارة واحدة} two {مختارتان} few {# مختارة} many {# مختارة} other {# مختارة}}"
+      },
+      "notifications": {
+        "eyebrow": "الخطوة 4 من 4",
+        "title": "كيف نُنبّهك؟",
+        "subtitle": "احصل على أفضل الوظائف فور نشرها.",
+        "emailLabel": "البريد الإلكتروني",
+        "emailHint": "مثالي للملخصات المفصّلة.",
+        "toggleEmailAriaLabel": "تفعيل الإشعارات عبر البريد الإلكتروني",
+        "alertsSentTo": "ستُرسَل التنبيهات إلى <b>{email}</b>."
+      }
+    },
+    "submit": {
+      "successTitle": "تم إنشاء الملف الشخصي",
+      "successDescription": "نبحث لك عن أفضل الوظائف.",
+      "errorTitle": "فشل الحفظ",
+      "errorFallback": "يرجى إعادة المحاولة."
+    }
+  }
+}

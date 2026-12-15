@@ -1,0 +1,205 @@
+{
+  "list": {
+    "title": "عروض العمل",
+    "countryLabel": "الدولة",
+    "countryAll": "كل الدول",
+    "countryAriaLabel": "تصفية العروض حسب الدولة",
+    "resultsCount": "{count, plural, =0 {لا توجد عروض تطابق بحثك} one {# عرض يطابق بحثك} other {# عروض تطابق بحثك}}",
+    "loadingCount": "جارٍ تحميل العروض…",
+    "filters": "الفلاتر",
+    "reset": "إعادة التعيين",
+    "resetFilters": "مسح الفلاتر",
+    "clearAll": "مسح الكل",
+    "apply": "تطبيق",
+    "activeFilters": "{count, plural, =0 {لا فلاتر نشطة} one {# نشط} other {# نشطة}}",
+    "viewGroupLabel": "نوع العرض",
+    "viewList": "عرض قائمة",
+    "viewGrid": "عرض شبكة",
+    "sortLabel": "الترتيب",
+    "sortRecent": "الأحدث",
+    "sortSalaryDesc": "الراتب (من الأعلى إلى الأدنى)",
+    "sortRelevance": "الأنسب",
+    "empty": {
+      "title": "لا توجد عروض تطابق معاييرك",
+      "description": "حاول توسيع بحثك بإزالة أحد الفلاتر أو استكشاف مسمى وظيفي آخر."
+    },
+    "error": {
+      "title": "خطأ في التحميل",
+      "description": "تعذّر تحميل العروض. تحقق من اتصالك وحاول مرة أخرى.",
+      "retry": "إعادة المحاولة"
+    },
+    "toast": {
+      "saved": "تم حفظ العرض",
+      "unsaved": "تمت الإزالة من المحفوظات",
+      "error": "خطأ",
+      "errorDescription": "تعذّر تسجيل الإجراء. حاول مرة أخرى."
+    },
+    "loading": {
+      "srLabel": "جارٍ تحميل العروض"
+    }
+  },
+  "listError": {
+    "title": "تعذّر تحميل العروض",
+    "description": "حدث خطأ أثناء تحميل قائمة العروض. تحقق من اتصالك وحاول مرة أخرى.",
+    "retry": "إعادة المحاولة"
+  },
+  "detail": {
+    "back": "العودة إلى العروض",
+    "companyAlt": "الشركة",
+    "descriptionHeading": "الوصف",
+    "descriptionUnavailable": "الوصف غير متوفر — راجع المصدر الرسمي لمزيد من التفاصيل.",
+    "viewOnSource": "عرض على {source}",
+    "salaryLabel": "الراتب",
+    "salaryToDiscuss": "قابل للتفاوض",
+    "salaryPer": "لكل {period}",
+    "period": {
+      "hour": "ساعة",
+      "day": "يوم",
+      "week": "أسبوع",
+      "month": "شهر",
+      "year": "سنة"
+    },
+    "applyOn": "قدِّم على {source}",
+    "apply": "قدِّم الآن",
+    "save": "حفظ",
+    "saved": "محفوظ",
+    "unsaveAria": "إزالة من المحفوظات",
+    "saveAria": "حفظ",
+    "shareAria": "مشاركة",
+    "shareJobAria": "مشاركة العرض",
+    "detailsHeading": "التفاصيل",
+    "meta": {
+      "source": "المصدر",
+      "reference": "المرجع",
+      "category": "الفئة",
+      "language": "اللغة",
+      "postedOn": "تاريخ النشر",
+      "salary": "الراتب"
+    },
+    "languageValue": {
+      "fr": "الفرنسية",
+      "en": "الإنجليزية"
+    },
+    "viaSource": "عبر {source}",
+    "similarHeading": "عروض مشابهة",
+    "notFound": {
+      "title": "هذا العرض لم يعد متاحًا",
+      "description": "ربما انتهت صلاحيته أو تمت إزالته من قبل صاحب العمل. اكتشف فرصًا أخرى تناسب ملفك الشخصي.",
+      "cta": "عرض الوظائف النشطة"
+    },
+    "error": {
+      "title": "تعذّر تحميل هذا العرض",
+      "description": "حدث خطأ. تحقق من اتصالك وحاول مرة أخرى.",
+      "retry": "إعادة المحاولة"
+    },
+    "toast": {
+      "saved": "تم حفظ العرض",
+      "unsaved": "تمت الإزالة من المحفوظات",
+      "error": "خطأ",
+      "errorDescription": "تعذّر تسجيل الإجراء.",
+      "linkUnavailable": "الرابط غير متاح",
+      "linkUnavailableDescription": "لا يوجد رابط تقديم مباشر لهذا العرض.",
+      "openingOn": "جارٍ الفتح على {source}",
+      "goodLuck": "بالتوفيق في تقديمك!",
+      "linkCopied": "تم نسخ الرابط",
+      "linkCopiedDescription": "يمكنك مشاركته الآن."
+    },
+    "share": {
+      "titleTemplate": "{title} · {company}",
+      "textTemplate": "اطّلع على هذا العرض على GlobalEmploi: {title}",
+      "defaultCompany": "GlobalEmploi"
+    },
+    "loading": {
+      "srLabel": "جارٍ تحميل العرض"
+    }
+  },
+  "detailError": {
+    "back": "العودة إلى العروض",
+    "title": "تعذّر تحميل هذا العرض",
+    "description": "حدث خطأ. تحقق من اتصالك وحاول مرة أخرى.",
+    "retry": "إعادة المحاولة"
+  },
+  "card": {
+    "companyFallback": "الشركة غير محددة",
+    "companyAvatarAlt": "الشركة",
+    "saveAria": "حفظ هذا العرض",
+    "unsaveAria": "إزالة من المحفوظات",
+    "removeAria": "إزالة من المحفوظات",
+    "contractUnknown": "العقد غير محدد",
+    "remoteUnknown": "النمط غير محدد",
+    "salaryToDiscuss": "الراتب قابل للتفاوض",
+    "viaSource": "عبر {source}"
+  },
+  "filters": {
+    "headings": {
+      "search": "البحث",
+      "location": "الموقع",
+      "contract": "نوع العقد",
+      "remote": "نمط العمل",
+      "salary": "الراتب السنوي",
+      "source": "المصدر",
+      "language": "اللغة",
+      "postedWithin": "منشور منذ"
+    },
+    "search": {
+      "placeholder": "كلمات مفتاحية، شركة…",
+      "ariaLabel": "بحث حر"
+    },
+    "salary": {
+      "sliderAriaLabel": "نطاق الراتب السنوي",
+      "note": "تشمل العروض التي لا تعرض الراتب عند عدم تطبيق أي فلتر.",
+      "maxPlus": "200k€+"
+    },
+    "remote": {
+      "all": "الكل",
+      "remote": "عن بُعد",
+      "hybrid": "هجين",
+      "on_site": "في الموقع"
+    },
+    "contract": {
+      "full_time": "دوام كامل",
+      "part_time": "دوام جزئي",
+      "contract": "عمل حر",
+      "internship": "تدريب",
+      "temporary": "مؤقت",
+      "other": "أخرى"
+    },
+    "language": {
+      "fr": "الفرنسية",
+      "en": "الإنجليزية"
+    },
+    "postedWithin": {
+      "1": "24 ساعة",
+      "7": "7 أيام",
+      "30": "30 يومًا",
+      "all": "كل العروض"
+    },
+    "chips": {
+      "queryLabel": "«{query}»",
+      "postedPrefix": "منشور · {value}",
+      "postedShort": {
+        "1": "24 س",
+        "7": "7 أيام",
+        "30": "30 يومًا"
+      }
+    },
+    "source": {
+      "job_bank": "Job Bank",
+      "jobicy": "Jobicy",
+      "himalayas": "Himalayas",
+      "arbeitnow": "Arbeitnow",
+      "remotive": "Remotive",
+      "remoteok": "RemoteOK",
+      "ats": "ATS عام"
+    }
+  },
+  "recommended": {
+    "eyebrow": "مقترح لك",
+    "heading": "الأقرب إلى ملفك الشخصي"
+  },
+  "format": {
+    "locationRemote": "عن بُعد",
+    "locationUnknown": "الموقع غير معروف",
+    "justNow": "الآن"
+  }
+}

@@ -1,0 +1,35 @@
+-- ============================================================================
+-- JobMarket — drop a redundant partial index on `jobs`. Forward-only; applies
+-- cleanly on a live DB that already ran 0001–0014. Paste into the Supabase SQL
+-- editor and run once. Idempotent: drop-index-if-exists.
+--
+-- WHY
+--   `jobs_active_posted_idx` (0001) is a partial index on (posted_date desc)
+--   WHERE status = 'active'. It is SUPERSEDED by `jobs_audience_active_idx`
+--   (0009): the same ordering, with the strictly-narrower predicate
+--   WHERE status = 'active' AND audience_verdict <> 'ineligible'.
+--
+--   Every read path that lists jobs — the board and the admin — only ever shows
+--   ELIGIBLE rows (verdict <> 'ineligible'); the product never lists confirmed-
+--   'ineligible' listings. So no query needs the broader active-only index: the
+--   audience-filtered index covers the same "active, newest first" scan for the
+--   only rows we serve, and the planner picks it for those queries already.
+--
+--   Keeping both means every insert/update/expire on the hottest table maintains
+--   two near-identical partial indexes. Dropping the redundant one cuts that
+--   write amplification with no read-path regression.
+--
+--   Forward-only: this does NOT edit 0001 (which still CREATEs the index) — it
+--   drops it on the live DB. A fresh DB built from 0001 onward will create then
+--   drop it; the end state is identical either way.
+-- ----------------------------------------------------------------------------
+drop index if exists public.jobs_active_posted_idx;
+
+-- ============================================================================
+-- Done. Sanity check (run with a privileged role):
+--   -- the redundant index is gone, the audience-filtered one remains:
+--   select indexname from pg_indexes
+--    where tablename = 'jobs'
+--      and indexname in ('jobs_active_posted_idx', 'jobs_audience_active_idx');
+--   -- => only jobs_audience_active_idx
+-- ============================================================================

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "titleDefault": "GlobalEmploi — Un job remote. Depuis l’Algérie.",
+    "titleTemplate": "%s · GlobalEmploi",
+    "description": "Postulez depuis l'Algérie aux offres remote ouvertes à la région et aux postes avec sponsoring de visa. Agrégées toutes les 8 heures depuis 6 boards publics (Remotive, RemoteOK, Himalayas, Jobicy, Arbeitnow, ATS). Notifications email dès qu'une offre correspond à votre profil."
+  },
+  "languageSwitcher": {
+    "label": "Langue",
+    "srLabel": "Changer de langue",
+    "fr": "Français",
+    "en": "English",
+    "ar": "العربية"
+  },
+  "actions": {
+    "close": "Fermer",
+    "closeNotification": "Fermer la notification",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  }
+}

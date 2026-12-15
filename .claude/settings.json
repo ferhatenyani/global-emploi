@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "defaultMode": "bypassPermissions",
+    "allow": [
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash",
+      "PowerShell",
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "Agent",
+      "Skill",
+      "Task",
+      "TodoWrite",
+      "NotebookEdit",
+      "WebFetch",
+      "WebSearch",
+      "Workflow",
+      "Artifact"
+    ]
+  },
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://api.z.ai/api/anthropic",
+    "ANTHROPIC_AUTH_TOKEN": "f14ff6c70eca4624998813334517ea4b.c6OMpIcSX4oy5q7z",
+    "ANTHROPIC_API_KEY": "f14ff6c70eca4624998813334517ea4b.c6OMpIcSX4oy5q7z",
+    "ANTHROPIC_MODEL": "glm-5.3",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "glm-5.3",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "glm-5.3",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "glm-5.3"
+  }
+}

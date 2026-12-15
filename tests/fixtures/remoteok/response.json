@@ -1,0 +1,33 @@
+[
+  {
+    "legal": "See https://remoteok.com/legal for terms. Attribution + dofollow backlink required."
+  },
+  {
+    "id": "12345",
+    "slug": "staff-engineer-hooli",
+    "epoch": 1748736000,
+    "date": "2026-06-01T00:00:00+00:00",
+    "company": "Hooli",
+    "position": "Staff Engineer",
+    "tags": ["dev", "full-time"],
+    "description": "<p>Write great code.</p>",
+    "location": "🇺🇸 United States",
+    "url": "https://remoteok.com/remote-jobs/12345",
+    "salary_min": 0,
+    "salary_max": 0
+  },
+  {
+    "id": "67890",
+    "slug": "devops-initech",
+    "epoch": 1748736000,
+    "date": "2026-06-01T00:00:00+00:00",
+    "company": "Initech",
+    "position": "DevOps Engineer",
+    "tags": ["devops", "contract"],
+    "description": "<p>Keep the lights on.</p>",
+    "location": "Worldwide",
+    "url": "https://remoteok.com/remote-jobs/67890",
+    "salary_min": 90000,
+    "salary_max": 140000
+  }
+]

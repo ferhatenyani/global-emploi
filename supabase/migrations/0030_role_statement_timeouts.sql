@@ -1,0 +1,60 @@
+-- ============================================================================
+-- JobMarket — per-role statement_timeout budgets.
+--
+-- Paste into the Supabase SQL editor and run once, AFTER 0029_gate_authed_on_active.sql.
+-- Idempotent: alter role is a no-op re-run.
+--
+-- WHY
+--   The app-side filter caps (apps/*/lib/repos/_postgrest.ts:FILTER_LIMITS)
+--   stop a hostile client from asking PostgREST to build a huge WHERE clause.
+--   They do NOT stop a client from calling PostgREST DIRECTLY with the anon
+--   key (which is publicly bundled) and skipping the app entirely. Without a
+--   DB-side statement timeout, a single crafted query — a very long ILIKE
+--   pattern, a full-text query that scans everything, a saved_jobs join
+--   against every row — can pin a Postgres backend until the connection
+--   pool starves.
+--
+--   Postgres has one canonical answer: `statement_timeout`. Set it per-role
+--   so a query cancels itself if it runs longer than the budget. The two
+--   web-exposed roles are `anon` (public job listings) and `authenticated`
+--   (signed-in users). We do NOT touch `service_role` (pipeline
+--   upsert_jobs batches can legitimately run for minutes) or `postgres`
+--   (superuser; migrations need unlimited time).
+--
+-- BUDGETS
+--   anon         → 5s  — the /jobs listing page issues one query; if it
+--                        can't return in 5s under load, we're better off
+--                        503-ing than piling on more waiting backends.
+--   authenticated→ 10s — signed-in surfaces do 2–3 queries per navigation
+--                        (jobs + saved + notifications). 10s per statement
+--                        is plenty and still bounds the worst case.
+--
+--   These are STATEMENT timeouts, not TRANSACTION timeouts — an idle-in-
+--   transaction hold is a separate concern (see `idle_in_transaction_session_timeout`
+--   which we leave at the Supabase project default).
+--
+-- ROLLBACK
+--   `alter role X reset statement_timeout` clears the per-role override and
+--   falls back to whatever the DB default is (typically 0 = unlimited).
+-- ============================================================================
+
+alter role anon           set statement_timeout = '5s';
+alter role authenticated  set statement_timeout = '10s';
+
+-- ============================================================================
+-- Done. Sanity checks:
+--
+--   -- confirm the settings are attached to the role:
+--   select rolname, rolconfig
+--   from pg_roles
+--   where rolname in ('anon', 'authenticated', 'service_role')
+--   order by rolname;
+--   -- expect: anon → {statement_timeout=5s}
+--   --        authenticated → {statement_timeout=10s}
+--   --        service_role → {} (untouched)
+--
+--   -- as an authenticated user, in the SQL editor:
+--   set role authenticated;
+--   select pg_sleep(11);   -- expect: canceling statement due to statement timeout
+--   reset role;
+-- ============================================================================

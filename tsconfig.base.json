@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "preserve",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": false,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "incremental": true,
+    "allowSyntheticDefaultImports": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@jobmarket/types": ["packages/types/src/index.ts"],
+      "@jobmarket/types/*": ["packages/types/src/*"],
+      "@jobmarket/ui": ["packages/ui/src/index.ts"],
+      "@jobmarket/ui/*": ["packages/ui/src/*"],
+      "@jobmarket/mock": ["packages/mock/src/index.ts"],
+      "@jobmarket/mock/*": ["packages/mock/src/*"]
+    }
+  },
+  "exclude": ["node_modules", "**/dist", "**/.next"]
+}

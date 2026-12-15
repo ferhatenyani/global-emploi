@@ -1,0 +1,205 @@
+{
+  "list": {
+    "title": "Offres d'emploi",
+    "countryLabel": "Pays",
+    "countryAll": "Tous les pays",
+    "countryAriaLabel": "Filtrer les offres par pays",
+    "resultsCount": "{count, plural, =0 {aucune offre ne correspond à votre recherche} one {# offre correspond à votre recherche} other {# offres correspondent à votre recherche}}",
+    "loadingCount": "Chargement des offres…",
+    "filters": "Filtres",
+    "reset": "Réinitialiser",
+    "resetFilters": "Réinitialiser les filtres",
+    "clearAll": "Tout effacer",
+    "apply": "Appliquer",
+    "activeFilters": "{count, plural, =0 {aucun filtre actif} one {# actif} other {# actifs}}",
+    "viewGroupLabel": "Type d'affichage",
+    "viewList": "Vue liste",
+    "viewGrid": "Vue grille",
+    "sortLabel": "Tri",
+    "sortRecent": "Plus récents",
+    "sortSalaryDesc": "Salaire décroissant",
+    "sortRelevance": "Pertinence",
+    "empty": {
+      "title": "Aucune offre ne correspond à vos critères",
+      "description": "Essayez d'élargir votre recherche en retirant un filtre ou en explorant un autre intitulé."
+    },
+    "error": {
+      "title": "Erreur de chargement",
+      "description": "Impossible de charger les offres. Vérifiez votre connexion et réessayez.",
+      "retry": "Réessayer"
+    },
+    "toast": {
+      "saved": "Offre sauvegardée",
+      "unsaved": "Retirée des sauvegardées",
+      "error": "Erreur",
+      "errorDescription": "L'action n'a pas pu être enregistrée. Réessayez."
+    },
+    "loading": {
+      "srLabel": "Chargement des offres"
+    }
+  },
+  "listError": {
+    "title": "Impossible de charger les offres",
+    "description": "Une erreur est survenue lors du chargement du feed. Vérifiez votre connexion et réessayez.",
+    "retry": "Réessayer"
+  },
+  "detail": {
+    "back": "Retour aux offres",
+    "companyAlt": "Entreprise",
+    "descriptionHeading": "Description",
+    "descriptionUnavailable": "Description non disponible — consultez la source officielle pour plus de détails.",
+    "viewOnSource": "Voir sur {source}",
+    "salaryLabel": "Salaire",
+    "salaryToDiscuss": "À discuter",
+    "salaryPer": "par {period}",
+    "period": {
+      "hour": "heure",
+      "day": "jour",
+      "week": "semaine",
+      "month": "mois",
+      "year": "an"
+    },
+    "applyOn": "Postuler sur {source}",
+    "apply": "Postuler",
+    "save": "Sauvegarder",
+    "saved": "Sauvegardée",
+    "unsaveAria": "Retirer des sauvegardées",
+    "saveAria": "Sauvegarder",
+    "shareAria": "Partager",
+    "shareJobAria": "Partager l'offre",
+    "detailsHeading": "Détails",
+    "meta": {
+      "source": "Source",
+      "reference": "Référence",
+      "category": "Catégorie",
+      "language": "Langue",
+      "postedOn": "Publié",
+      "salary": "Salaire"
+    },
+    "languageValue": {
+      "fr": "Français",
+      "en": "Anglais"
+    },
+    "viaSource": "via {source}",
+    "similarHeading": "Offres similaires",
+    "notFound": {
+      "title": "Cette offre n'est plus disponible",
+      "description": "Elle a peut-être expiré ou été retirée par l'employeur. Découvrez d'autres opportunités correspondant à votre profil.",
+      "cta": "Voir les offres actives"
+    },
+    "error": {
+      "title": "Impossible de charger cette offre",
+      "description": "Une erreur est survenue. Vérifiez votre connexion et réessayez.",
+      "retry": "Réessayer"
+    },
+    "toast": {
+      "saved": "Offre sauvegardée",
+      "unsaved": "Retirée des sauvegardées",
+      "error": "Erreur",
+      "errorDescription": "L'action n'a pas pu être enregistrée.",
+      "linkUnavailable": "Lien indisponible",
+      "linkUnavailableDescription": "Cette offre n'a pas de lien de candidature direct.",
+      "openingOn": "Ouverture sur {source}",
+      "goodLuck": "Bonne chance pour votre candidature !",
+      "linkCopied": "Lien copié",
+      "linkCopiedDescription": "Vous pouvez maintenant le partager."
+    },
+    "share": {
+      "titleTemplate": "{title} · {company}",
+      "textTemplate": "Découvrez cette offre sur GlobalEmploi : {title}",
+      "defaultCompany": "GlobalEmploi"
+    },
+    "loading": {
+      "srLabel": "Chargement de l'offre"
+    }
+  },
+  "detailError": {
+    "back": "Retour aux offres",
+    "title": "Impossible de charger cette offre",
+    "description": "Une erreur est survenue. Vérifiez votre connexion et réessayez.",
+    "retry": "Réessayer"
+  },
+  "card": {
+    "companyFallback": "Entreprise non précisée",
+    "companyAvatarAlt": "Entreprise",
+    "saveAria": "Sauvegarder cette offre",
+    "unsaveAria": "Retirer des sauvegardées",
+    "removeAria": "Retirer des sauvegardées",
+    "contractUnknown": "Contrat n/c",
+    "remoteUnknown": "Mode n/c",
+    "salaryToDiscuss": "Salaire à discuter",
+    "viaSource": "via {source}"
+  },
+  "filters": {
+    "headings": {
+      "search": "Recherche",
+      "location": "Localisation",
+      "contract": "Type de contrat",
+      "remote": "Mode de travail",
+      "salary": "Salaire annuel",
+      "source": "Source",
+      "language": "Langue",
+      "postedWithin": "Publié depuis"
+    },
+    "search": {
+      "placeholder": "Mots-clés, entreprise…",
+      "ariaLabel": "Recherche libre"
+    },
+    "salary": {
+      "sliderAriaLabel": "Fourchette de salaire annuel",
+      "note": "Inclut les offres sans salaire affiché lorsqu'aucun filtre n'est appliqué.",
+      "maxPlus": "200k€+"
+    },
+    "remote": {
+      "all": "Tous",
+      "remote": "Télétravail",
+      "hybrid": "Hybride",
+      "on_site": "Sur site"
+    },
+    "contract": {
+      "full_time": "CDI",
+      "part_time": "CDD",
+      "contract": "Freelance",
+      "internship": "Alternance",
+      "temporary": "Intérim",
+      "other": "Autre"
+    },
+    "language": {
+      "fr": "Français",
+      "en": "Anglais"
+    },
+    "postedWithin": {
+      "1": "24 heures",
+      "7": "7 jours",
+      "30": "30 jours",
+      "all": "Toutes les offres"
+    },
+    "chips": {
+      "queryLabel": "« {query} »",
+      "postedPrefix": "Publié · {value}",
+      "postedShort": {
+        "1": "24h",
+        "7": "7 jours",
+        "30": "30 jours"
+      }
+    },
+    "source": {
+      "job_bank": "Job Bank",
+      "jobicy": "Jobicy",
+      "himalayas": "Himalayas",
+      "arbeitnow": "Arbeitnow",
+      "remotive": "Remotive",
+      "remoteok": "RemoteOK",
+      "ats": "ATS public"
+    }
+  },
+  "recommended": {
+    "eyebrow": "Recommandées pour vous",
+    "heading": "Au plus près de votre profil"
+  },
+  "format": {
+    "locationRemote": "Télétravail",
+    "locationUnknown": "Localisation inconnue",
+    "justNow": "à l'instant"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "titleDefault": "GlobalEmploi — وظيفة عن بُعد. من الجزائر.",
+    "titleTemplate": "%s · GlobalEmploi",
+    "description": "تقدّم من الجزائر إلى وظائف عن بُعد مفتوحة للمنطقة، وإلى مناصب تشمل كفالة تأشيرة. مُجمَّعة كل 8 ساعات من 6 لوحات عمل عامة (Remotive وRemoteOK وHimalayas وJobicy وArbeitnow وATS). إشعارات بالبريد فور تطابُق عرض مع ملفك."
+  },
+  "languageSwitcher": {
+    "label": "اللغة",
+    "srLabel": "تغيير اللغة",
+    "fr": "Français",
+    "en": "English",
+    "ar": "العربية"
+  },
+  "actions": {
+    "close": "إغلاق",
+    "closeNotification": "إغلاق الإشعار",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة"
+  }
+}

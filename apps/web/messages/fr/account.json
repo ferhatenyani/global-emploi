@@ -1,0 +1,345 @@
+{
+  "chrome": {
+    "brandAriaLabel": "GlobalEmploi — accueil",
+    "search": {
+      "placeholder": "Titre, entreprise, ville…",
+      "mobilePlaceholder": "Rechercher une offre…",
+      "ariaLabel": "Rechercher une offre",
+      "openAriaLabel": "Rechercher",
+      "closeAriaLabel": "Fermer la recherche"
+    },
+    "nav": {
+      "jobs": "Offres",
+      "saved": "Sauvegardées",
+      "notifications": "Notifications",
+      "profile": "Profil",
+      "settings": "Paramètres",
+      "logout": "Se déconnecter"
+    },
+    "mobileNav": {
+      "jobs": "Offres",
+      "saved": "Sauvegardées",
+      "notifications": "Notifications",
+      "profile": "Profil"
+    },
+    "userMenu": {
+      "openAriaLabel": "Ouvrir le menu utilisateur",
+      "profile": "Profil",
+      "settings": "Paramètres",
+      "logout": "Se déconnecter",
+      "language": "Langue"
+    },
+    "bell": {
+      "ariaLabelWithCount": "{count, plural, one {Notifications (# non lue)} other {Notifications (# non lues)}}",
+      "ariaLabel": "Notifications"
+    },
+    "logout": {
+      "toastTitle": "Vous êtes déconnecté",
+      "toastDescription": "À très bientôt sur GlobalEmploi."
+    }
+  },
+  "stickySaveBar": {
+    "regionLabel": "Modifications non enregistrées",
+    "message": "Modifications non enregistrées",
+    "shortMessage": "Modifications",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "unsavedChangesWarning": "Vous avez des modifications non enregistrées."
+  },
+  "error": {
+    "title": "Cette page a rencontré un problème.",
+    "description": "Une erreur inattendue est survenue pendant le chargement. Réessayez, ou revenez aux offres et reprenez votre exploration.",
+    "retry": "Réessayer",
+    "backToJobs": "Retour aux offres",
+    "technicalDetails": "Détails techniques",
+    "unknownError": "Erreur inconnue"
+  },
+  "loading": {
+    "srLabel": "Chargement en cours"
+  },
+  "saved": {
+    "eyebrow": "Votre sélection",
+    "title": "Offres sauvegardées",
+    "loadingCount": "Chargement…",
+    "emptyCount": "Aucune offre conservée pour le moment",
+    "count": "{count, plural, one {<b>#</b> offre conservée} other {<b>#</b> offres conservées}}",
+    "sortLabel": "Tri",
+    "sort": {
+      "recent": "Plus récentes",
+      "oldest": "Plus anciennes"
+    },
+    "errorTitle": "Erreur",
+    "loadError": "Impossible de charger vos offres sauvegardées.",
+    "retry": "Réessayer",
+    "emptyTitle": "Aucune offre sauvegardée pour l'instant",
+    "emptyDescription": "Cliquez sur l'icône signet d'une offre qui vous intéresse pour la retrouver ici. Vous pourrez les comparer et postuler plus tard.",
+    "browseJobs": "Parcourir les offres",
+    "removeToastTitle": "Offre retirée",
+    "undo": "Annuler",
+    "restoreErrorTitle": "Erreur",
+    "restoreErrorDescription": "Impossible de restaurer l'offre.",
+    "removeErrorTitle": "Erreur",
+    "removeErrorDescription": "L'offre n'a pas pu être retirée."
+  },
+  "notifications": {
+    "list": {
+      "title": "Notifications",
+      "subtitle": "Vos alertes email apparaissent ici.",
+      "loadSessionError": "Impossible de charger votre session.",
+      "genericLoadError": "Une erreur est survenue lors du chargement.",
+      "markAllRead": "Marquer tout comme lue",
+      "markAllReadToastTitle": "Notifications marquées comme lues",
+      "actionImpossibleTitle": "Action impossible",
+      "markReadAriaLabel": "Marquer comme lue",
+      "tabs": {
+        "all": "Toutes",
+        "unread": "Non lues",
+        "email": "Email"
+      },
+      "buckets": {
+        "today": "Aujourd'hui",
+        "yesterday": "Hier",
+        "thisWeek": "Cette semaine",
+        "older": "Plus ancien"
+      },
+      "channelEmail": "Email",
+      "matchesProfile": "Correspond à votre profil",
+      "matchesProfileWithPreview": "Correspond à votre profil · {preview}",
+      "rowAriaLabel": "{headline}. {status}. {time}.",
+      "errorTitle": "Impossible de charger vos notifications",
+      "retry": "Réessayer",
+      "emptyFilteredTitle": "Aucune notification dans ce filtre",
+      "emptyTitle": "Aucune notification pour l'instant",
+      "emptyFilteredDescription": "Changez de filtre ou revenez plus tard. Les nouvelles alertes apparaîtront ici dès leur envoi.",
+      "emptyDescription": "Configurez vos préférences de notification pour recevoir des alertes email dès qu'une offre correspond à votre profil.",
+      "viewAll": "Voir toutes les notifications",
+      "configure": "Configurer"
+    },
+    "relativeTime": {
+      "justNow": "à l'instant",
+      "oneMinute": "il y a 1 min",
+      "minutes": "il y a {count} min",
+      "hours": "il y a {count} h",
+      "days": "il y a {count} j"
+    },
+    "status": {
+      "read": "Lue",
+      "sent": "Envoyée",
+      "queued": "En cours",
+      "failed": "Échec"
+    }
+  },
+  "settings": {
+    "notifications": {
+      "eyebrow": "Paramètres",
+      "title": "Notifications",
+      "badgeActive": "Actives",
+      "badgeInactive": "Désactivées",
+      "summaryNone": "Aucune notification activée",
+      "summaryEmail": "Notifications par e-mail",
+      "channelCardTitle": "Canal",
+      "channelCardDescription": "Nous vous envoyons des alertes par e-mail dès qu'une nouvelle offre correspond à votre profil.",
+      "emailLabel": "E-mail",
+      "toggleEmailAriaLabel": "Activer les notifications par e-mail",
+      "changeEmail": "Modifier l'adresse e-mail",
+      "savedToastTitle": "Préférences enregistrées",
+      "saveErrorTitle": "Échec de la sauvegarde"
+    }
+  },
+  "profile": {
+    "tabs": {
+      "profile": "Profil",
+      "account": "Compte"
+    },
+    "header": {
+      "activeBadge": "Actif"
+    },
+    "personal": {
+      "title": "Informations personnelles",
+      "description": "Ces informations apparaîtront sur votre profil.",
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "E-mail",
+      "emailHelp": "Pour modifier votre adresse e-mail, <a>contactez le support</a>."
+    },
+    "domain": {
+      "title": "Domaine",
+      "description": "Le secteur dans lequel vous cherchez.",
+      "fieldLabel": "Domaine professionnel"
+    },
+    "locations": {
+      "title": "Localisations",
+      "description": "Villes où vous souhaitez travailler."
+    },
+    "save": {
+      "successTitle": "Profil enregistré",
+      "successDescription": "Vos informations ont été mises à jour.",
+      "errorTitle": "Échec",
+      "errorFallback": "Impossible de sauvegarder."
+    },
+    "security": {
+      "title": "Sécurité",
+      "description": "Mot de passe et accès au compte.",
+      "changePassword": "Changer mon mot de passe"
+    },
+    "passwordModal": {
+      "title": "Changer mon mot de passe",
+      "description": "Saisissez votre mot de passe actuel et choisissez-en un nouveau.",
+      "cancel": "Annuler",
+      "submit": "Mettre à jour",
+      "currentLabel": "Mot de passe actuel",
+      "newLabel": "Nouveau mot de passe",
+      "newHelp": "Au moins 8 caractères.",
+      "confirmLabel": "Confirmer le nouveau mot de passe",
+      "successTitle": "Mot de passe mis à jour",
+      "successDescription": "Vous pouvez vous reconnecter avec votre nouveau mot de passe.",
+      "errorMinLength": "Le nouveau mot de passe doit faire au moins 8 caractères.",
+      "errorMismatch": "Les deux mots de passe ne correspondent pas.",
+      "errorFallback": "Échec de la mise à jour."
+    },
+    "dangerZone": {
+      "title": "Zone dangereuse",
+      "description": "La suppression du compte est définitive. Vos offres sauvegardées, notifications et préférences seront effacées.",
+      "deleteAccount": "Supprimer mon compte"
+    },
+    "deleteModal": {
+      "title": "Supprimer mon compte",
+      "description": "Cette action est irréversible. Pour confirmer, saisissez SUPPRIMER en majuscules.",
+      "cancel": "Annuler",
+      "submit": "Supprimer définitivement",
+      "confirmLabel": "Tapez SUPPRIMER pour confirmer",
+      "confirmPlaceholder": "SUPPRIMER",
+      "confirmKeyword": "SUPPRIMER",
+      "errorConfirmRequired": "Veuillez saisir SUPPRIMER pour confirmer.",
+      "errorFallback": "Suppression impossible.",
+      "genericFailure": "Suppression du compte impossible.",
+      "successTitle": "Compte supprimé",
+      "successDescription": "Vos données ont été effacées."
+    }
+  },
+  "profileFields": {
+    "domains": {
+      "tech": { "label": "Développement", "description": "Web, mobile, data, DevOps" },
+      "design": { "label": "Design", "description": "Produit, UX, branding" },
+      "marketing": { "label": "Marketing", "description": "Growth, contenu, SEO" },
+      "sales": { "label": "Ventes", "description": "Account, SDR, business dev" },
+      "finance": { "label": "Finance", "description": "Contrôle, audit, analyse" },
+      "healthcare": { "label": "Santé", "description": "Soins, médical, paramédical" },
+      "education": { "label": "Éducation", "description": "Enseignement, formation" },
+      "logistics": { "label": "Logistique", "description": "Supply chain, transport" },
+      "customer_service": { "label": "Support client", "description": "Hotline, service après-vente" },
+      "hr": { "label": "Ressources humaines", "description": "Recrutement, paie, RH" },
+      "legal": { "label": "Juridique", "description": "Droit, conformité, contrats" },
+      "other": { "label": "Autre", "description": "Un domaine non listé" }
+    },
+    "cities": {
+      "Télétravail": "Télétravail",
+      "Alger": "Alger",
+      "Oran": "Oran",
+      "Constantine": "Constantine",
+      "Annaba": "Annaba",
+      "Sétif": "Sétif",
+      "Paris": "Paris",
+      "Lyon": "Lyon",
+      "Marseille": "Marseille",
+      "Bruxelles": "Bruxelles",
+      "Londres": "Londres",
+      "Berlin": "Berlin",
+      "Madrid": "Madrid",
+      "Montréal": "Montréal",
+      "Toronto": "Toronto",
+      "Autre": "Autre"
+    },
+    "countries": {
+      "DZ": "Algérie",
+      "MA": "Maroc",
+      "TN": "Tunisie",
+      "FR": "France",
+      "BE": "Belgique",
+      "CH": "Suisse",
+      "DE": "Allemagne",
+      "ES": "Espagne",
+      "IT": "Italie",
+      "PT": "Portugal",
+      "NL": "Pays-Bas",
+      "GB": "Royaume-Uni",
+      "IE": "Irlande",
+      "CA": "Canada",
+      "US": "États-Unis",
+      "AE": "Émirats arabes unis",
+      "SA": "Arabie saoudite",
+      "QA": "Qatar",
+      "EG": "Égypte",
+      "SN": "Sénégal",
+      "CI": "Côte d'Ivoire",
+      "ML": "Mali"
+    },
+    "languages": {
+      "fr": "Français",
+      "en": "Anglais",
+      "es": "Espagnol",
+      "de": "Allemand",
+      "ar": "Arabe"
+    },
+    "contracts": {
+      "full_time": "CDI",
+      "part_time": "CDD",
+      "contract": "Freelance / Mission",
+      "alternance": "Alternance / Stage",
+      "temporary": "Intérim",
+      "other": "Autre"
+    },
+    "availability": {
+      "immediate": "Immédiate",
+      "one_month": "Dans 1 mois",
+      "three_months": "Dans 3 mois",
+      "no_rush": "Pas pressé"
+    }
+  },
+  "onboarding": {
+    "brand": "GlobalEmploi",
+    "stepBadge": "{step} / {total}",
+    "progressAriaLabel": "Progression de la configuration: étape {step} sur {total}",
+    "skip": "Plus tard",
+    "back": "Précédent",
+    "continue": "Continuer",
+    "finish": "Terminer",
+    "steps": {
+      "domain": {
+        "eyebrow": "Étape 1 sur 4",
+        "title": "Quel est votre domaine ?",
+        "subtitle": "Nous personnalisons les offres selon votre profil.",
+        "radiogroupLabel": "Domaine professionnel"
+      },
+      "country": {
+        "eyebrow": "Étape 2 sur 4",
+        "title": "Où résidez-vous ?",
+        "subtitle": "Ce pays devient votre filtre par défaut sur les offres.",
+        "countryLabel": "Pays de résidence",
+        "radiogroupLabel": "Pays de résidence"
+      },
+      "location": {
+        "eyebrow": "Étape 3 sur 4",
+        "title": "Où cherchez-vous ?",
+        "subtitle": "Sélectionnez les villes qui vous intéressent.",
+        "citiesLabel": "Villes",
+        "citiesCount": "{count, plural, one {# sélectionnée} other {# sélectionnées}}"
+      },
+      "notifications": {
+        "eyebrow": "Étape 4 sur 4",
+        "title": "Comment vous alerter ?",
+        "subtitle": "Recevez les meilleures offres dès leur publication.",
+        "emailLabel": "E-mail",
+        "emailHint": "Idéal pour les récapitulatifs détaillés.",
+        "toggleEmailAriaLabel": "Activer les notifications par e-mail",
+        "alertsSentTo": "Les alertes seront envoyées à <b>{email}</b>."
+      }
+    },
+    "submit": {
+      "successTitle": "Profil créé",
+      "successDescription": "Nous cherchons les meilleures offres pour vous.",
+      "errorTitle": "Échec de la sauvegarde",
+      "errorFallback": "Veuillez réessayer."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  // Bundler-style resolution is intentional: it lets this module be dropped into a
+  // Next.js/Supabase repo (which also uses a bundler) without rewriting imports to
+  // add ".js" extensions. `tsx` runs the scripts directly; `tsc --noEmit` only typechecks.
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022"],
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": false,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true
+  },
+  // Test files live next to source but are excluded from the pipeline typecheck:
+  // they pull in vitest types and are run/typechecked by vitest (esbuild), not tsc.
+  "include": ["src"],
+  "exclude": ["node_modules", "data", "src/**/*.test.ts"]
+}

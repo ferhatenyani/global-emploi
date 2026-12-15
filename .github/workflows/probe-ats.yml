@@ -1,0 +1,56 @@
+# ============================================================================
+# JobMarket — scheduled ATS slug re-probe. Runs `npm run probe:ats` weekly to
+# re-validate the curated company list in src/sources/ats/companies.ts.
+#
+# WHY this exists: ATS feeds carry no eligibility field, so for that source
+# eligibility is a per-EMPLOYER curated assertion (visaSponsor) — every on-site
+# role at a listed company is asserted 'eligible'. That correctness rests
+# entirely on companies.ts staying accurate: a renamed/removed slug 404s, and a
+# company that quietly stopped posting yields 0 rows. Either drifts silently in
+# the normal fetch:all run (one bad company is logged and skipped). This job
+# probes each board on its own and goes RED when a slug is unreachable or empty,
+# so the list gets pruned/replaced instead of silently rotting.
+#
+# Probe-only: it writes to NO store and needs NO secrets (the ATS boards are
+# public, no-auth). Separate from fetch-jobs.yml on purpose — different cadence,
+# different failure meaning (this red = "fix the curated list", not "ingest broke").
+# ============================================================================
+name: Probe ATS slugs
+
+on:
+  schedule:
+    # Weekly, Monday 06:00 UTC. The curated list changes on a human timescale;
+    # daily would be noise. GitHub may delay scheduled runs under load — fine here.
+    - cron: "0 6 * * 1"
+  # Allow manual "Run workflow" from the Actions tab (handy after editing companies.ts).
+  workflow_dispatch:
+
+concurrency:
+  group: probe-ats
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      # Exits non-zero (job goes red) if any curated slug is unreachable or empty.
+      - name: Probe ATS company slugs
+        run: pnpm run probe:ats

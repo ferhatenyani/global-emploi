@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /*
+   * JobMarket palette — three semantic accents (primary blue, secondary green,
+   * accent amber) exposed as CSS variables so the switcher can vary the primary
+   * hue at runtime via `data-palette` on <html>. Defaults match
+   * packages/ui/src/tokens/colors.ts. Secondary + accent stay constant across
+   * palette variants: the tri-color identity is what makes the brand read as
+   * one system.
+   */
+  :root {
+    color-scheme: light;
+
+    --color-bg: 250 250 252;
+    --color-surface: 255 255 255;
+    --color-surface-elevated: 255 255 255;
+    --color-surface-muted: 244 244 247;
+    --color-text: 22 22 24;
+    --color-text-secondary: 72 72 78;
+    --color-text-tertiary: 134 134 142;
+    --color-text-inverse: 255 255 255;
+    --color-border: 228 228 233;
+    --color-border-strong: 209 209 214;
+
+    /* Default palette: Azure (#1A88FF). Overridden per [data-palette]. */
+    --color-primary-50: 241 248 255;
+    --color-primary-100: 222 236 255;
+    --color-primary-200: 186 216 255;
+    --color-primary-300: 140 191 255;
+    --color-primary-400: 78 161 255;
+    --color-primary-500: 26 136 255;
+    --color-primary-600: 0 111 230;
+    --color-primary-700: 0 87 184;
+    --color-primary-800: 0 65 137;
+    --color-primary-900: 0 45 94;
+    --color-primary-950: 0 26 56;
+
+    /* Secondary (#16C47F) — kept constant across palette variants. */
+    --color-secondary-50: 234 251 243;
+    --color-secondary-100: 207 246 225;
+    --color-secondary-200: 162 236 197;
+    --color-secondary-300: 102 219 160;
+    --color-secondary-400: 48 203 136;
+    --color-secondary-500: 22 196 127;
+    --color-secondary-600: 15 162 104;
+    --color-secondary-700: 12 128 84;
+    --color-secondary-800: 10 96 66;
+    --color-secondary-900: 7 63 44;
+    --color-secondary-950: 4 35 23;
+
+    /* Accent (#FFB400) — kept constant across palette variants. */
+    --color-accent-50: 255 248 229;
+    --color-accent-100: 255 238 191;
+    --color-accent-200: 255 223 133;
+    --color-accent-300: 255 206 71;
+    --color-accent-400: 255 192 31;
+    --color-accent-500: 255 180 0;
+    --color-accent-600: 214 147 0;
+    --color-accent-700: 169 115 0;
+    --color-accent-800: 123 84 0;
+    --color-accent-900: 82 55 0;
+    --color-accent-950: 42 27 0;
+
+    --overlay: rgba(0, 0, 0, 0.40);
+    --selection: rgba(26, 136, 255, 0.20);
+
+    --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, system-ui, sans-serif;
+  }
+
+  .dark {
+    color-scheme: dark;
+
+    --color-bg: 10 10 11;
+    --color-surface: 22 22 24;
+    --color-surface-elevated: 31 31 34;
+    --color-surface-muted: 31 31 34;
+    --color-text: 250 250 252;
+    --color-text-secondary: 209 209 214;
+    --color-text-tertiary: 168 168 176;
+    --color-text-inverse: 10 10 11;
+    --color-border: 44 44 48;
+    --color-border-strong: 72 72 78;
+
+    --overlay: rgba(0, 0, 0, 0.60);
+    --selection: rgba(78, 161, 255, 0.30);
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-family: var(--font-sans);
+    /* Smooth anchor-link scroll. Overridden to `auto` under
+       prefers-reduced-motion (see block below). */
+    scroll-behavior: smooth;
+    /* Keep anchor targets clear of the sticky marketing nav
+       (h-14 mobile / h-16 desktop + top-3/top-5 + pt-2/pt-3). */
+    scroll-padding-top: 88px;
+  }
+
+  body {
+    @apply bg-bg text-text;
+    font-feature-settings: 'cv11', 'ss01', 'ss03';
+  }
+
+  ::selection {
+    background-color: var(--selection);
+  }
+
+  :focus-visible {
+    outline: none;
+  }
+
+  /* Honor reduced-motion preference at the root. */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 1ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 1ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  /*
+   * Scrollbar policy (app-wide)
+   * ---------------------------------------------------------------
+   *  - The native OS scrollbar on <html> (far-right of the viewport,
+   *    main page scroll) is left visible and unstyled.
+   *  - Every other scrollable container — popovers, drawers, modals,
+   *    sidebars, listboxes, tables, snap-rails — keeps its scroll
+   *    behavior but hides the scrollbar chrome.
+   *  - `body { overflow-x: hidden }` prevents any rogue wide element
+   *    from forcing a horizontal scrollbar on the viewport.
+   *  Components no longer need per-element scrollbar utilities.
+   */
+  *:not(html)::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+  *:not(html) {
+    scrollbar-width: none;       /* Firefox */
+    -ms-overflow-style: none;    /* legacy Edge / IE */
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  /* Tabular numerals for prices, KPIs, dates. */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
