@@ -1,0 +1,38 @@
+node_modules/
+.env
+.env.local
+
+# Local pipeline output + downloaded source files (never commit data or secrets)
+data/store/*.json
+data/jobbank/*.csv
+data/jobbank/*.CSV
+
+# Keep the folders so a fresh clone has somewhere to write
+!data/store/.gitkeep
+!data/jobbank/.gitkeep
+
+*.log
+.DS_Store
+
+# Private project notes (local context only)
+NOTES.md
+
+.env.local
+.env
+
+# Frontend monorepo
+.next/
+out/
+dist/
+build/
+.turbo/
+.cache/
+*.tsbuildinfo
+.pnpm-store/
+coverage/
+.vercel
+
+# local tooling / secrets
+.claude/settings.json
+.claude/settings.local.json
+supabase/.temp/

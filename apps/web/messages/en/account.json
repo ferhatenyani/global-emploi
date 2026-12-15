@@ -1,0 +1,345 @@
+{
+  "chrome": {
+    "brandAriaLabel": "GlobalEmploi — home",
+    "search": {
+      "placeholder": "Title, company, city…",
+      "mobilePlaceholder": "Search jobs…",
+      "ariaLabel": "Search jobs",
+      "openAriaLabel": "Search",
+      "closeAriaLabel": "Close search"
+    },
+    "nav": {
+      "jobs": "Jobs",
+      "saved": "Saved",
+      "notifications": "Notifications",
+      "profile": "Profile",
+      "settings": "Settings",
+      "logout": "Log out"
+    },
+    "mobileNav": {
+      "jobs": "Jobs",
+      "saved": "Saved",
+      "notifications": "Notifications",
+      "profile": "Profile"
+    },
+    "userMenu": {
+      "openAriaLabel": "Open user menu",
+      "profile": "Profile",
+      "settings": "Settings",
+      "logout": "Log out",
+      "language": "Language"
+    },
+    "bell": {
+      "ariaLabelWithCount": "{count, plural, one {Notifications (# unread)} other {Notifications (# unread)}}",
+      "ariaLabel": "Notifications"
+    },
+    "logout": {
+      "toastTitle": "You have been logged out",
+      "toastDescription": "See you soon on GlobalEmploi."
+    }
+  },
+  "stickySaveBar": {
+    "regionLabel": "Unsaved changes",
+    "message": "Unsaved changes",
+    "shortMessage": "Changes",
+    "cancel": "Cancel",
+    "save": "Save",
+    "unsavedChangesWarning": "You have unsaved changes."
+  },
+  "error": {
+    "title": "This page ran into a problem.",
+    "description": "An unexpected error occurred while loading. Try again, or go back to jobs and resume browsing.",
+    "retry": "Try again",
+    "backToJobs": "Back to jobs",
+    "technicalDetails": "Technical details",
+    "unknownError": "Unknown error"
+  },
+  "loading": {
+    "srLabel": "Loading"
+  },
+  "saved": {
+    "eyebrow": "Your selection",
+    "title": "Saved jobs",
+    "loadingCount": "Loading…",
+    "emptyCount": "Nothing saved yet",
+    "count": "{count, plural, one {<b>#</b> saved job} other {<b>#</b> saved jobs}}",
+    "sortLabel": "Sort",
+    "sort": {
+      "recent": "Most recent",
+      "oldest": "Oldest first"
+    },
+    "errorTitle": "Error",
+    "loadError": "Could not load your saved jobs.",
+    "retry": "Try again",
+    "emptyTitle": "Nothing saved yet",
+    "emptyDescription": "Tap the bookmark icon on a job you like to keep it here. You can compare them and apply later.",
+    "browseJobs": "Browse jobs",
+    "removeToastTitle": "Job removed",
+    "undo": "Undo",
+    "restoreErrorTitle": "Error",
+    "restoreErrorDescription": "Could not restore the job.",
+    "removeErrorTitle": "Error",
+    "removeErrorDescription": "The job could not be removed."
+  },
+  "notifications": {
+    "list": {
+      "title": "Notifications",
+      "subtitle": "Your email alerts appear here.",
+      "loadSessionError": "Could not load your session.",
+      "genericLoadError": "Something went wrong while loading.",
+      "markAllRead": "Mark all as read",
+      "markAllReadToastTitle": "Notifications marked as read",
+      "actionImpossibleTitle": "Action failed",
+      "markReadAriaLabel": "Mark as read",
+      "tabs": {
+        "all": "All",
+        "unread": "Unread",
+        "email": "Email"
+      },
+      "buckets": {
+        "today": "Today",
+        "yesterday": "Yesterday",
+        "thisWeek": "This week",
+        "older": "Older"
+      },
+      "channelEmail": "Email",
+      "matchesProfile": "Matches your profile",
+      "matchesProfileWithPreview": "Matches your profile · {preview}",
+      "rowAriaLabel": "{headline}. {status}. {time}.",
+      "errorTitle": "Could not load your notifications",
+      "retry": "Try again",
+      "emptyFilteredTitle": "No notifications in this filter",
+      "emptyTitle": "No notifications yet",
+      "emptyFilteredDescription": "Change the filter or check back later. New alerts will show up here as soon as they are sent.",
+      "emptyDescription": "Set your notification preferences to receive email alerts as soon as a job matches your profile.",
+      "viewAll": "View all notifications",
+      "configure": "Configure"
+    },
+    "relativeTime": {
+      "justNow": "just now",
+      "oneMinute": "1 min ago",
+      "minutes": "{count} min ago",
+      "hours": "{count} h ago",
+      "days": "{count} d ago"
+    },
+    "status": {
+      "read": "Read",
+      "sent": "Sent",
+      "queued": "Pending",
+      "failed": "Failed"
+    }
+  },
+  "settings": {
+    "notifications": {
+      "eyebrow": "Settings",
+      "title": "Notifications",
+      "badgeActive": "Active",
+      "badgeInactive": "Disabled",
+      "summaryNone": "No notifications enabled",
+      "summaryEmail": "Email notifications",
+      "channelCardTitle": "Channel",
+      "channelCardDescription": "We'll email you an alert as soon as a new job matches your profile.",
+      "emailLabel": "Email",
+      "toggleEmailAriaLabel": "Enable email notifications",
+      "changeEmail": "Change email address",
+      "savedToastTitle": "Preferences saved",
+      "saveErrorTitle": "Save failed"
+    }
+  },
+  "profile": {
+    "tabs": {
+      "profile": "Profile",
+      "account": "Account"
+    },
+    "header": {
+      "activeBadge": "Active"
+    },
+    "personal": {
+      "title": "Personal information",
+      "description": "This information will appear on your profile.",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "emailHelp": "To change your email address, <a>contact support</a>."
+    },
+    "domain": {
+      "title": "Field",
+      "description": "The field you're searching in.",
+      "fieldLabel": "Professional field"
+    },
+    "locations": {
+      "title": "Locations",
+      "description": "Cities where you'd like to work."
+    },
+    "save": {
+      "successTitle": "Profile saved",
+      "successDescription": "Your information has been updated.",
+      "errorTitle": "Failed",
+      "errorFallback": "Could not save."
+    },
+    "security": {
+      "title": "Security",
+      "description": "Password and account access.",
+      "changePassword": "Change my password"
+    },
+    "passwordModal": {
+      "title": "Change my password",
+      "description": "Enter your current password and pick a new one.",
+      "cancel": "Cancel",
+      "submit": "Update",
+      "currentLabel": "Current password",
+      "newLabel": "New password",
+      "newHelp": "At least 8 characters.",
+      "confirmLabel": "Confirm new password",
+      "successTitle": "Password updated",
+      "successDescription": "You can now sign in with your new password.",
+      "errorMinLength": "The new password must be at least 8 characters.",
+      "errorMismatch": "The two passwords do not match.",
+      "errorFallback": "Update failed."
+    },
+    "dangerZone": {
+      "title": "Danger zone",
+      "description": "Account deletion is permanent. Your saved jobs, notifications and preferences will be erased.",
+      "deleteAccount": "Delete my account"
+    },
+    "deleteModal": {
+      "title": "Delete my account",
+      "description": "This action is irreversible. To confirm, type DELETE in capital letters.",
+      "cancel": "Cancel",
+      "submit": "Delete permanently",
+      "confirmLabel": "Type DELETE to confirm",
+      "confirmPlaceholder": "DELETE",
+      "confirmKeyword": "DELETE",
+      "errorConfirmRequired": "Please type DELETE to confirm.",
+      "errorFallback": "Deletion failed.",
+      "genericFailure": "Could not delete the account.",
+      "successTitle": "Account deleted",
+      "successDescription": "Your data has been erased."
+    }
+  },
+  "profileFields": {
+    "domains": {
+      "tech": { "label": "Development", "description": "Web, mobile, data, DevOps" },
+      "design": { "label": "Design", "description": "Product, UX, branding" },
+      "marketing": { "label": "Marketing", "description": "Growth, content, SEO" },
+      "sales": { "label": "Sales", "description": "Account, SDR, business dev" },
+      "finance": { "label": "Finance", "description": "Control, audit, analysis" },
+      "healthcare": { "label": "Healthcare", "description": "Care, medical, paramedical" },
+      "education": { "label": "Education", "description": "Teaching, training" },
+      "logistics": { "label": "Logistics", "description": "Supply chain, transport" },
+      "customer_service": { "label": "Customer support", "description": "Hotline, after-sales" },
+      "hr": { "label": "Human resources", "description": "Recruiting, payroll, HR" },
+      "legal": { "label": "Legal", "description": "Law, compliance, contracts" },
+      "other": { "label": "Other", "description": "A field not listed" }
+    },
+    "cities": {
+      "Télétravail": "Remote",
+      "Alger": "Algiers",
+      "Oran": "Oran",
+      "Constantine": "Constantine",
+      "Annaba": "Annaba",
+      "Sétif": "Setif",
+      "Paris": "Paris",
+      "Lyon": "Lyon",
+      "Marseille": "Marseille",
+      "Bruxelles": "Brussels",
+      "Londres": "London",
+      "Berlin": "Berlin",
+      "Madrid": "Madrid",
+      "Montréal": "Montreal",
+      "Toronto": "Toronto",
+      "Autre": "Other"
+    },
+    "languages": {
+      "fr": "French",
+      "en": "English",
+      "es": "Spanish",
+      "de": "German",
+      "ar": "Arabic"
+    },
+    "countries": {
+      "DZ": "Algeria",
+      "MA": "Morocco",
+      "TN": "Tunisia",
+      "FR": "France",
+      "BE": "Belgium",
+      "CH": "Switzerland",
+      "DE": "Germany",
+      "ES": "Spain",
+      "IT": "Italy",
+      "PT": "Portugal",
+      "NL": "Netherlands",
+      "GB": "United Kingdom",
+      "IE": "Ireland",
+      "CA": "Canada",
+      "US": "United States",
+      "AE": "United Arab Emirates",
+      "SA": "Saudi Arabia",
+      "QA": "Qatar",
+      "EG": "Egypt",
+      "SN": "Senegal",
+      "CI": "Ivory Coast",
+      "ML": "Mali"
+    },
+    "contracts": {
+      "full_time": "Full-time",
+      "part_time": "Part-time",
+      "contract": "Freelance / Contract",
+      "alternance": "Apprenticeship / Internship",
+      "temporary": "Temporary",
+      "other": "Other"
+    },
+    "availability": {
+      "immediate": "Immediate",
+      "one_month": "In 1 month",
+      "three_months": "In 3 months",
+      "no_rush": "No rush"
+    }
+  },
+  "onboarding": {
+    "brand": "GlobalEmploi",
+    "stepBadge": "{step} / {total}",
+    "progressAriaLabel": "Setup progress: step {step} of {total}",
+    "skip": "Later",
+    "back": "Back",
+    "continue": "Continue",
+    "finish": "Finish",
+    "steps": {
+      "domain": {
+        "eyebrow": "Step 1 of 4",
+        "title": "What's your field?",
+        "subtitle": "We personalize jobs based on your profile.",
+        "radiogroupLabel": "Professional field"
+      },
+      "country": {
+        "eyebrow": "Step 2 of 4",
+        "title": "Where do you live?",
+        "subtitle": "This country becomes your default filter on the jobs feed.",
+        "countryLabel": "Country of residence",
+        "radiogroupLabel": "Country of residence"
+      },
+      "location": {
+        "eyebrow": "Step 3 of 4",
+        "title": "Where are you looking?",
+        "subtitle": "Pick the cities you're interested in.",
+        "citiesLabel": "Cities",
+        "citiesCount": "{count, plural, one {# selected} other {# selected}}"
+      },
+      "notifications": {
+        "eyebrow": "Step 4 of 4",
+        "title": "How should we alert you?",
+        "subtitle": "Get the best jobs as soon as they're posted.",
+        "emailLabel": "Email",
+        "emailHint": "Ideal for detailed digests.",
+        "toggleEmailAriaLabel": "Enable email notifications",
+        "alertsSentTo": "Alerts will be sent to <b>{email}</b>."
+      }
+    },
+    "submit": {
+      "successTitle": "Profile created",
+      "successDescription": "We're finding the best jobs for you.",
+      "errorTitle": "Save failed",
+      "errorFallback": "Please try again."
+    }
+  }
+}

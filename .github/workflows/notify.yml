@@ -1,0 +1,84 @@
+# ============================================================================
+# JobMarket — email digests (ARCHITECTURE.md §9). Runs `pnpm run notify:users`
+# once a day, decoupled from the fetch.
+#
+# Why its own workflow: notify used to be a step inside fetch-jobs.yml, which
+# runs every 8h under `timeout-minutes: 20`. That meant up to 3 digests/day per
+# user, and the send loop had to finish inside the fetch job's leftover budget
+# (~100 sends/min x 20 min ~= 2000 digests) or the job was SIGKILLed mid-send —
+# red every cycle past ~2k users. Here it gets one digest/day and a 60-minute
+# budget of its own.
+#
+# Why 09:00: ~1h after the 08:00 UTC fetch, so "jobs added since the watermark"
+# is fresh. The worker is watermark-driven, so a delayed or skipped run just
+# means the next one covers a wider window — it never double-sends.
+#
+# Required repo secrets (Settings > Secrets and variables > Actions):
+#   SUPABASE_URL                — https://<project-ref>.supabase.co
+#   SUPABASE_SERVICE_ROLE_KEY   — server-side key; bypasses RLS. NEVER expose
+#                                 this to a browser/client bundle.
+#   RESEND_API_KEY              — resend.com API key. Unset = the send step is
+#                                 skipped (the workflow is a no-op until email
+#                                 is configured).
+#   NOTIFY_FROM_EMAIL           — verified sender, e.g. "JobMarket <jobs@domain>"
+#   NOTIFY_APP_URL              — public web-app URL for the digest's links
+# ============================================================================
+name: Notify users
+
+on:
+  schedule:
+    # Daily at 09:00 UTC — one digest per user per day.
+    - cron: "0 9 * * *"
+  # Allow manual "Run workflow" from the Actions tab.
+  workflow_dispatch:
+
+# Never let two send runs overlap (a manual run during a scheduled one, or a
+# slow run bleeding into the next day). The in-progress run wins — killing it
+# mid-send would strand the watermark.
+concurrency:
+  group: notify
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    # The send loop is rate-limited, not compute-bound: this bounds how many
+    # digests one run can deliver. See NOTIFY_MAX_REQ_PER_MIN below.
+    timeout-minutes: 60
+    env:
+      JOB_STORE: supabase
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      NOTIFY_FROM_EMAIL: ${{ secrets.NOTIFY_FROM_EMAIL }}
+      NOTIFY_APP_URL: ${{ secrets.NOTIFY_APP_URL }}
+      # SIZE THIS TO THE RESEND PLAN — it is the ceiling on digests per run.
+      # The default (100/min, unset = fall back to src/config.ts) x the 60-minute
+      # timeout above ~= 6000 digests. Raise it (repo variable, Settings >
+      # Secrets and variables > Actions > Variables) for a larger fleet, and
+      # raise timeout-minutes with it; keep it under the plan's rate limit
+      # (Resend's default is ~2 req/s = 120/min) or sends start 429ing.
+      NOTIFY_MAX_REQ_PER_MIN: ${{ vars.NOTIFY_MAX_REQ_PER_MIN }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      # A digest send failure fails this job — the red run IS the alert, and it
+      # is now independent of the fetch job's health.
+      - name: Notify matching users
+        if: ${{ env.RESEND_API_KEY != '' }}
+        run: pnpm run notify:users

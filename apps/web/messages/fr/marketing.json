@@ -1,0 +1,397 @@
+{
+  "nav": {
+    "brandAriaLabel": "GlobalEmploi — accueil",
+    "primaryNavAriaLabel": "Navigation principale",
+    "mobileNavAriaLabel": "Navigation mobile",
+    "mobileMenuAriaLabel": "Menu de navigation",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "links": {
+      "live": "En direct",
+      "numbers": "Chiffres",
+      "faq": "FAQ"
+    },
+    "login": "Se connecter",
+    "signup": "S'inscrire"
+  },
+  "footer": {
+    "heading": "L'emploi à distance, sans les frontières.",
+    "description": "Postulez depuis l'Algérie aux offres remote et aux postes sponsorisés. Agrégées toutes les 8 heures depuis six boards publics et 27 employeurs curatés.",
+    "columns": {
+      "product": {
+        "title": "Produit",
+        "links": {
+          "exploreJobs": "Explorer les offres",
+          "marketNumbers": "Chiffres du marché",
+          "emailAlerts": "Alertes email",
+          "createAccount": "Créer un compte"
+        }
+      },
+      "resources": {
+        "title": "Ressources",
+        "links": {
+          "faq": "FAQ",
+          "aggregatedSources": "Sources agrégées"
+        }
+      },
+      "company": {
+        "title": "Entreprise",
+        "links": {
+          "about": "À propos",
+          "contact": "Contact"
+        }
+      },
+      "legal": {
+        "title": "Légal",
+        "links": {
+          "terms": "Conditions d'utilisation",
+          "privacy": "Politique de confidentialité",
+          "mentions": "Mentions légales"
+        }
+      }
+    },
+    "copyright": "© 2026 GlobalEmploi. Tous droits réservés.",
+    "sourcesLabel": "Sources agrégées :"
+  },
+  "sourceTicker": {
+    "heading": "Connecté à 7 sources publiques"
+  },
+  "landing": {
+    "hero": {
+      "resume": "Reprendre",
+      "unlock": "Débloquer mes offres",
+      "fallbackJobs": "offres cette semaine",
+      "fallbackFree": "0 DA"
+    },
+    "numbers": {
+      "headingEyebrow": "Cinq chiffres vérifiables",
+      "headingSkeleton": "Ce qu'on livre, en cinq mesures.",
+      "heading": "Cinq chiffres, tous vérifiables.",
+      "intro": "Chaque nombre ci-dessous est mesuré : compté à la main dans la config source, ou lu en direct depuis la base et les API publiques.",
+      "carouselAriaLabel": "Cinq chiffres vérifiables",
+      "positionSeparator": "/",
+      "prevCard": "Carte précédente",
+      "nextCard": "Carte suivante",
+      "tablistAriaLabel": "Aller à une carte",
+      "cardTabLabel": "Carte {index} sur {total}",
+      "anchor": {
+        "kicker": "Sur GlobalEmploi · à l'instant",
+        "headline": "offres actives, indexées et vérifiées.",
+        "subtext": "Sur un vivier de {himalayasTotal}+ postes remote suivis en amont, croisés avec Remotive, RemoteOK, Jobicy, Arbeitnow et {atsCompaniesCount} ATS.",
+        "viewAllAriaLabel": "Voir toutes les offres actives"
+      },
+      "sponsors": {
+        "headline": "employeurs sponsors du visa.",
+        "subtext": "{atsCompaniesCount} sur 500+ partenaires suivis."
+      },
+      "sources": {
+        "headline": "sources actives en base."
+      },
+      "price": {
+        "kicker": "Statut du jour",
+        "unit": "DA",
+        "headline": "pour ouvrir un compte, aujourd'hui.",
+        "subtext": "Pas de carte bancaire. Aucun plan payant."
+      },
+      "cadence": {
+        "kicker": "Cadence",
+        "headline": "entre deux cycles de scan.",
+        "subtext": "Programmé côté GitHub Actions, vérifiable en repo public."
+      }
+    },
+    "faq": {
+      "eyebrow": "Questions",
+      "heading": "Ce qu'on nous demande le plus souvent.",
+      "supporting": "Six questions qui reviennent chaque semaine. Une réponse honnête, pas une brochure.",
+      "items": {
+        "algeria": {
+          "q": "Je suis en Algérie. Ça marche depuis chez moi ?",
+          "aBefore": "Oui, c'est le cas d'usage principal. Postulez à un job remote ouvert à l'EMEA ou à un poste sponsorisé depuis ",
+          "aCities": "Alger, Oran, Constantine, Casablanca, Tunis",
+          "aAfter": ", ou n'importe où ailleurs. Aucune obligation d'être déjà en Europe."
+        },
+        "free": {
+          "q": "C'est vraiment gratuit ?",
+          "a": "Aujourd'hui, oui. Pas de carte bancaire, pas de plan payant, pas de plafond. Si ça change un jour, ce sera annoncé à l'avance, pas dans un pop-up en pleine session."
+        },
+        "alerts": {
+          "q": "Les alertes email arrivent à quelle fréquence ?",
+          "a": "Au maximum une par cycle de 8 heures, quand une offre récente correspond aux critères de votre profil. Vous choisissez vos domaines, vos villes, vos filtres. Pas de spam sur ce qui ne colle pas."
+        },
+        "apply": {
+          "q": "On postule depuis GlobalEmploi ?",
+          "a": "Non. Un clic vous renvoie sur la source officielle : l'ATS de l'entreprise (Greenhouse, Lever, Ashby) ou le board d'origine. GlobalEmploi ne s'interpose jamais entre vous et le recruteur, et ne prélève rien sur la mise en relation."
+        },
+        "sources": {
+          "q": "Comment les sources sont-elles choisies ?",
+          "a": "Six boards publics (Remotive, RemoteOK, Himalayas, Jobicy, Arbeitnow) plus une liste curatée de 27 employeurs qui sponsorisent le visa via leurs ATS publics. Chaque source est ré-évaluée périodiquement : produit-elle des offres réellement accessibles depuis le Maghreb ?"
+        },
+        "privacy": {
+          "q": "Mes données sont-elles revendues ?",
+          "a": "Non. Elles ne quittent pas la base. Vous pouvez supprimer votre compte à tout moment depuis les paramètres. La suppression est immédiate et complète."
+        }
+      }
+    },
+    "closing": {
+      "eyebrow": "Trente secondes",
+      "heading": "Créez un compte, débloquez vos premières offres.",
+      "blurbBold": "Gratuit, sans carte bancaire.",
+      "blurbRest": "Suppression du compte en un clic.",
+      "resume": "Reprendre",
+      "unlock": "Débloquer mes offres",
+      "fallbackKicker": "Créer un compte · 30 secondes",
+      "fallbackHeading": "Puis 5 offres alignées arrivent dans votre inbox.",
+      "fallbackBadge": "0 DA · liens vérifiés"
+    },
+    "liveJobs": {
+      "eyebrow": "En direct",
+      "heading": "Ce qui bouge maintenant.",
+      "supporting": "Un échantillon de ce qui remonte à chaque cycle de scan. Postes récents, employeurs vérifiés, salaires quand ils sont publiés."
+    },
+    "jobsTicker": {},
+    "videoLoop": {}
+  },
+  "page": {
+    "sectionEyebrow": "Cinq chiffres vérifiables",
+    "sectionHeading": "Ce qu'on livre, en cinq mesures.",
+    "lastScanFewMinutes": "il y a quelques min",
+    "lastScanMinutes": "il y a {minutes} min",
+    "lastScanHours": "il y a {hours} h"
+  },
+  "error": {
+    "title": "Quelque chose s'est mal passé",
+    "description": "Une erreur inattendue est survenue. Réessayez ou revenez plus tard — le problème est probablement temporaire.",
+    "retry": "Réessayer",
+    "backHome": "Retour à l'accueil",
+    "technicalDetails": "Détails techniques",
+    "unknownError": "Erreur inconnue"
+  },
+  "notFound": {
+    "metaTitle": "Page introuvable",
+    "metaDescription": "Cette page n'existe pas ou a été déplacée.",
+    "badge": "Erreur 404",
+    "heading": "Page introuvable",
+    "description": "Cette page n'existe pas ou a été déplacée. Vérifiez le lien ou revenez à l'accueil.",
+    "backHome": "Retour à l'accueil",
+    "viewJobs": "Voir les offres",
+    "reportProblem": "Signaler le problème"
+  },
+  "loading": {
+    "srLabel": "Chargement en cours"
+  },
+  "about": {
+    "metaTitle": "À propos · GlobalEmploi",
+    "metaDescription": "Notre mission, mentions légales, politique de confidentialité et conditions d'utilisation de GlobalEmploi.",
+    "tabs": {
+      "listAriaLabel": "Sections",
+      "lastUpdated": "Dernière mise à jour : {date}.",
+      "lastUpdatedDate": "16 juillet 2026",
+      "placeholder": "[À COMPLÉTER]",
+      "apropos": {
+        "label": "À propos",
+        "eyebrow": "Notre projet",
+        "heading": "À propos de GlobalEmploi"
+      },
+      "mentions": {
+        "label": "Mentions légales",
+        "eyebrow": "Informations légales",
+        "heading": "Mentions légales"
+      },
+      "confidentialite": {
+        "label": "Confidentialité",
+        "eyebrow": "Vos données",
+        "heading": "Politique de confidentialité"
+      },
+      "cgu": {
+        "label": "Conditions d'utilisation",
+        "eyebrow": "Utilisation du service",
+        "heading": "Conditions générales d'utilisation"
+      }
+    },
+    "apropos": {
+      "intro": "GlobalEmploi rassemble en un seul endroit les offres d'emploi en télétravail publiées sur les grands job boards internationaux, pour les candidats de la région MENA qui cherchent à travailler à distance sans quitter leur pays.",
+      "mission": {
+        "title": "Notre mission",
+        "body": "Rendre visible aux candidats algériens et de la région MENA les postes remote réellement ouverts à leur profil. La plupart des grands job boards mélangent des offres restreintes à certaines zones géographiques avec des offres véritablement mondiales : nous filtrons cette information pour ne garder que ce qui compte pour vous."
+      },
+      "aggregated": {
+        "title": "Ce que nous agrégeons",
+        "body": "Les offres proviennent de six job boards publics — Remotive, RemoteOK, Himalayas, Jobicy, Arbeitnow et Job Bank — ainsi que d'une sélection d'ATS (systèmes de suivi des candidatures) d'employeurs ouvertement remote-friendly. Nous ne publions aucune offre en notre nom : chaque annonce renvoie vers sa source d'origine pour la candidature."
+      },
+      "howItWorks": {
+        "title": "Comment ça fonctionne",
+        "body1": "Toutes les 8 heures, notre pipeline récupère l'état courant de chaque source, normalise les offres dans un format unifié, puis met à jour la base : les nouvelles offres apparaissent, les offres retirées par leur source sont marquées comme expirées. Vous voyez donc un catalogue qui reflète ce qui est réellement en ligne au moment où vous consultez.",
+        "body2": "Nous nous appuyons sur une évaluation d'éligibilité par offre : chaque annonce est analysée pour vérifier si un résident d'Algérie (ou plus largement du Maghreb) peut y postuler sans exigence implicite de résidence ou de permis de travail local."
+      },
+      "team": {
+        "title": "L'équipe",
+        "body": "GlobalEmploi est développé depuis 2026 par un fondateur solo, basé en Algérie. Le projet est né du constat qu'il manquait un point d'entrée clair pour les candidats de la région MENA vers le marché de l'emploi distant international."
+      },
+      "contact": {
+        "title": "Nous contacter",
+        "bodyBefore": "Pour toute question, suggestion ou signalement, écrivez-nous à ",
+        "bodyAfter": "."
+      }
+    },
+    "mentions": {
+      "publisher": {
+        "title": "Éditeur du site",
+        "line1": "Le site GlobalEmploi (globalemploi.com) est édité par :",
+        "legalForm": "Forme juridique :",
+        "capital": "Capital social :",
+        "rc": "Registre du commerce (RC) :",
+        "nif": "Numéro d'identification fiscale (NIF) :",
+        "address": "Adresse du siège social :",
+        "contact": "Contact :"
+      },
+      "director": {
+        "title": "Directeur de la publication",
+        "bodyBefore": "Le directeur de la publication est : ",
+        "bodyAfter": "."
+      },
+      "hosting": {
+        "title": "Hébergement",
+        "hostedBy": "Le site est hébergé par :",
+        "address": "Adresse :",
+        "contact": "Contact :"
+      },
+      "ip": {
+        "title": "Propriété intellectuelle",
+        "body1": "L'ensemble des éléments du site (interface, code source, marque, logo, textes rédigés par l'éditeur) est protégé par le droit de la propriété intellectuelle. Toute reproduction ou réutilisation sans autorisation préalable est interdite.",
+        "body2": "Les offres d'emploi affichées sont la propriété de leurs éditeurs respectifs (Remotive, RemoteOK, Himalayas, Jobicy, Arbeitnow, Job Bank et les employeurs curatés). GlobalEmploi n'est ni l'employeur ni l'auteur de ces offres et se contente d'en faciliter la découverte."
+      },
+      "report": {
+        "title": "Signalement d'un contenu",
+        "bodyBefore": "Toute personne estimant qu'un contenu affiché sur le site porte atteinte à ses droits peut nous en informer à ",
+        "bodyAfter": ". Le contenu concerné sera examiné et, le cas échéant, retiré."
+      },
+      "law": {
+        "title": "Droit applicable",
+        "bodyBefore": "Les présentes mentions légales sont régies par le droit algérien. Tout litige relève de la compétence des tribunaux du siège social de l'éditeur — juridiction : ",
+        "bodyAfter": "."
+      }
+    },
+    "confidentialite": {
+      "introBefore": "La présente politique décrit comment GlobalEmploi collecte, utilise et protège vos données personnelles. Elle s'inscrit dans le cadre de la ",
+      "introBold": "loi n° 18-07 du 10 juin 2018",
+      "introAfter": " relative à la protection des personnes physiques dans le traitement des données à caractère personnel, applicable en Algérie.",
+      "s1": {
+        "title": "1. Données que nous collectons",
+        "body1": "Lorsque vous créez un compte, nous collectons : votre adresse email, un nom d'affichage, un mot de passe (stocké de façon chiffrée), le domaine professionnel qui vous intéresse et vos préférences de recherche (types de contrat, villes, canaux de notification).",
+        "body2": "Nous enregistrons également, au fil de votre utilisation : les offres que vous sauvegardez, l'historique des notifications qui vous ont été envoyées, et des journaux techniques (horodatage, adresse IP, user-agent) pour la sécurité du service."
+      },
+      "s2": {
+        "title": "2. Finalités du traitement",
+        "body": "Vos données servent exclusivement à faire fonctionner le service : afficher les offres pertinentes pour votre profil, vous envoyer les alertes que vous avez configurées, sécuriser votre compte et améliorer la qualité des recommandations. Elles ne sont jamais utilisées à des fins publicitaires ni cédées à des tiers commerciaux."
+      },
+      "s3": {
+        "title": "3. Base légale",
+        "body": "Le traitement repose sur votre consentement (création de compte, activation des alertes) et sur l'exécution du service que vous avez souscrit (affichage personnalisé du catalogue). Les journaux techniques sont conservés au titre de l'intérêt légitime lié à la sécurité de la plateforme."
+      },
+      "s4": {
+        "title": "4. Sous-traitants",
+        "intro": "Pour faire fonctionner le service, nous nous appuyons sur des prestataires techniques qui traitent une partie de vos données en tant que sous-traitants, strictement selon nos instructions :",
+        "supabaseBold": "Supabase",
+        "supabaseRest": " — hébergement de la base de données (comptes, offres, notifications).",
+        "resendBold": "Resend",
+        "resendRest": " — envoi des emails transactionnels et des alertes que vous avez configurées.",
+        "hostBold": "Hébergeur du site",
+        "hostRest": " — ",
+        "hostAfter": ".",
+        "outro": "Certains de ces prestataires sont susceptibles de traiter vos données en dehors du territoire algérien. Nous ne recourons qu'à des prestataires offrant un niveau de protection contractuellement équivalent aux exigences de la loi 18-07."
+      },
+      "s5": {
+        "title": "5. Durée de conservation",
+        "body": "Les données de compte sont conservées tant que votre compte est actif. À la suppression du compte, les données personnelles sont effacées sous 30 jours, à l'exception de celles que la loi nous impose de conserver plus longtemps (par ex. journaux de sécurité)."
+      },
+      "s6": {
+        "title": "6. Vos droits",
+        "intro": "Conformément à la loi 18-07, vous disposez d'un droit d'accès, de rectification, d'opposition et d'effacement sur vos données. Vous pouvez également :",
+        "deleteBold": "Supprimer votre compte à tout moment",
+        "deleteRest": " depuis la page Profil — cette action déclenche la suppression de vos données personnelles dans les délais indiqués ci-dessus.",
+        "copyBefore": "Nous demander une copie de vos données ou leur rectification en écrivant à ",
+        "copyAfter": ".",
+        "complain": "Introduire une réclamation auprès de l'Autorité nationale de protection des données à caractère personnel (ANPDP)."
+      },
+      "s7": {
+        "title": "7. Cookies",
+        "body1": "Nous n'utilisons que des cookies strictement nécessaires au fonctionnement du service : un cookie de session pour vous maintenir connecté et les cookies de mise en cache et de préférences (thème clair / sombre, langue) posés par votre navigateur.",
+        "body2": "Aucun cookie publicitaire, ni cookie de suivi tiers, ni traceur analytique n'est déposé sur votre appareil. Vous pouvez à tout moment vider les cookies de votre navigateur — cela vous déconnectera simplement du site."
+      },
+      "s8": {
+        "title": "8. Sécurité",
+        "body": "Les communications avec nos serveurs sont chiffrées via HTTPS. Les mots de passe sont stockés sous forme de hash cryptographique. L'accès aux données en base est restreint par des règles de sécurité au niveau des lignes (RLS) qui garantissent qu'un utilisateur ne peut voir que ses propres données."
+      },
+      "s9": {
+        "title": "9. Contact",
+        "bodyBefore": "Pour exercer vos droits ou pour toute question relative à la protection de vos données, écrivez-nous à ",
+        "bodyAfter": "."
+      }
+    },
+    "cgu": {
+      "s1": {
+        "title": "1. Objet",
+        "body": "Les présentes conditions générales d'utilisation (CGU) régissent l'utilisation du site GlobalEmploi, accessible à l'adresse globalemploi.com. En accédant au service, vous acceptez sans réserve les présentes conditions. Si vous ne les acceptez pas, veuillez ne pas utiliser le service."
+      },
+      "s2": {
+        "title": "2. Description du service",
+        "body": "GlobalEmploi est un service d'agrégation d'offres d'emploi publiques provenant de plusieurs sources tierces. Le service est gratuit pour les candidats et n'a pas vocation à percevoir de rémunération de l'utilisateur final. Nous ne sommes ni employeur, ni intermédiaire de recrutement."
+      },
+      "s3": {
+        "title": "3. Public visé et éligibilité",
+        "body": "Le service s'adresse principalement aux candidats résidant en Algérie et plus largement dans la région MENA (Moyen-Orient et Afrique du Nord). Il est ouvert aux utilisateurs du monde entier, sous réserve qu'ils soient âgés d'au moins 18 ans à la création de leur compte."
+      },
+      "s4": {
+        "title": "4. Création de compte",
+        "body": "L'accès aux fonctionnalités personnalisées (sauvegarde d'offres, alertes email) nécessite la création d'un compte. Vous vous engagez à fournir des informations exactes et à préserver la confidentialité de vos identifiants. Vous êtes responsable de toute activité réalisée depuis votre compte."
+      },
+      "s5": {
+        "title": "5. Utilisation acceptable",
+        "intro": "Vous vous interdisez notamment de :",
+        "item1": "détourner le service à des fins d'automatisation massive (scraping, abus d'API), y compris en utilisant les emails d'alerte pour reconstituer notre catalogue ;",
+        "item2": "tenter d'obtenir un accès non autorisé aux comptes d'autres utilisateurs ou aux systèmes de l'éditeur ;",
+        "item3": "utiliser le service pour publier, collecter ou diffuser des contenus illégaux, frauduleux ou portant atteinte aux droits de tiers.",
+        "outro": "Tout usage abusif peut entraîner la suspension ou la suppression du compte concerné, sans indemnité."
+      },
+      "s6": {
+        "title": "6. Sources tierces",
+        "body1": "Les offres affichées proviennent de plateformes externes (RemoteOK, Remotive, Himalayas, Jobicy, Arbeitnow, Job Bank et employeurs curatés via leurs ATS). GlobalEmploi n'est ni l'employeur ni l'auteur de ces offres. Chaque annonce indique sa source d'origine et vous redirige vers celle-ci pour postuler.",
+        "body2Before": "Conformément aux conditions imposées par ces sources, la ré-agrégation ou la republication de leurs contenus sur des services tiers est interdite. Les liens vers RemoteOK sont maintenus en ",
+        "body2Em": "dofollow",
+        "body2After": " conformément à leurs conditions."
+      },
+      "s7": {
+        "title": "7. Disponibilité du service",
+        "body": "Nous mettons en œuvre nos meilleurs efforts pour garantir la disponibilité du service, sans obligation de résultat. Le service peut être temporairement indisponible pour maintenance, mise à jour ou en cas d'incident technique. Aucune indemnité ne pourra être réclamée à ce titre."
+      },
+      "s8": {
+        "title": "8. Limitation de responsabilité",
+        "body": "Le service est fourni « en l'état ». Nous ne garantissons ni l'exactitude, ni l'exhaustivité, ni la fraîcheur des offres affichées : celles-ci reflètent l'état de nos sources au moment du dernier cycle de collecte. GlobalEmploi ne peut être tenu responsable des décisions professionnelles prises sur la base des contenus affichés, ni des relations que vous nouez avec les employeurs."
+      },
+      "s9": {
+        "title": "9. Propriété intellectuelle",
+        "body": "La marque, le logo, la charte graphique et le code source de GlobalEmploi sont protégés. Toute reproduction ou réutilisation sans autorisation préalable est interdite. Les contenus issus des sources tierces restent la propriété de leurs ayants droit respectifs."
+      },
+      "s10": {
+        "title": "10. Suppression du compte",
+        "bodyBefore": "Vous pouvez supprimer votre compte à tout moment depuis la page Profil. Cette action entraîne la suppression de vos données personnelles dans les délais et selon les modalités décrits dans la ",
+        "bodyLink": "politique de confidentialité",
+        "bodyAfter": "."
+      },
+      "s11": {
+        "title": "11. Modification des conditions",
+        "body": "Les présentes conditions peuvent être mises à jour à tout moment pour refléter des évolutions du service ou du cadre légal. La version en vigueur est celle publiée sur cette page. Nous informerons les utilisateurs enregistrés par email en cas de modification substantielle."
+      },
+      "s12": {
+        "title": "12. Droit applicable et juridiction",
+        "bodyBefore": "Les présentes conditions sont régies par le droit algérien. Tout litige relatif à leur interprétation ou à leur exécution relève de la compétence exclusive des tribunaux algériens compétents — juridiction : ",
+        "bodyAfter": ". Pour les utilisateurs situés dans un autre pays, les dispositions impératives de leur droit national restent applicables."
+      },
+      "s13": {
+        "title": "13. Contact",
+        "bodyBefore": "Pour toute question relative aux présentes conditions, écrivez-nous à ",
+        "bodyAfter": "."
+      }
+    }
+  }
+}

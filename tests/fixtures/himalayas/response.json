@@ -1,0 +1,33 @@
+{
+  "totalCount": 2,
+  "jobs": [
+    {
+      "guid": "https://himalayas.app/companies/data-co/jobs/ml-engineer-abc",
+      "title": "Machine Learning Engineer",
+      "companyName": "DataCo",
+      "companySlug": "data-co",
+      "employmentType": "Full Time",
+      "pubDate": 1748736000,
+      "applicationLink": "https://himalayas.app/companies/data-co/jobs/ml-engineer-abc",
+      "locationRestrictions": ["Canada"],
+      "categories": ["Machine-Learning-Engineering"],
+      "minSalary": 100000,
+      "maxSalary": 150000,
+      "currency": "CAD",
+      "salaryPeriod": "annual",
+      "description": "<p>Train models at scale.</p>"
+    },
+    {
+      "guid": "https://himalayas.app/companies/acme-corp/jobs/frontend-dev-xyz",
+      "title": "Frontend Developer",
+      "companyName": "name",
+      "companySlug": "acme-corp",
+      "employmentType": "Contract",
+      "pubDate": 1748736000,
+      "applicationLink": "https://himalayas.app/companies/acme-corp/jobs/frontend-dev-xyz",
+      "locationRestrictions": ["Worldwide"],
+      "categories": ["Software-Development"],
+      "excerpt": "Build accessible UIs."
+    }
+  ]
+}

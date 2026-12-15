@@ -1,0 +1,205 @@
+{
+  "list": {
+    "title": "Job listings",
+    "countryLabel": "Country",
+    "countryAll": "All countries",
+    "countryAriaLabel": "Filter jobs by country",
+    "resultsCount": "{count, plural, =0 {no jobs match your search} one {# job matches your search} other {# jobs match your search}}",
+    "loadingCount": "Loading jobs…",
+    "filters": "Filters",
+    "reset": "Reset",
+    "resetFilters": "Reset filters",
+    "clearAll": "Clear all",
+    "apply": "Apply",
+    "activeFilters": "{count, plural, =0 {no active filters} one {# active} other {# active}}",
+    "viewGroupLabel": "Display type",
+    "viewList": "List view",
+    "viewGrid": "Grid view",
+    "sortLabel": "Sort",
+    "sortRecent": "Most recent",
+    "sortSalaryDesc": "Salary (high to low)",
+    "sortRelevance": "Relevance",
+    "empty": {
+      "title": "No jobs match your criteria",
+      "description": "Try broadening your search by removing a filter or exploring a different title."
+    },
+    "error": {
+      "title": "Loading error",
+      "description": "Unable to load jobs. Check your connection and try again.",
+      "retry": "Retry"
+    },
+    "toast": {
+      "saved": "Job saved",
+      "unsaved": "Removed from saved",
+      "error": "Error",
+      "errorDescription": "The action could not be saved. Please try again."
+    },
+    "loading": {
+      "srLabel": "Loading jobs"
+    }
+  },
+  "listError": {
+    "title": "Unable to load jobs",
+    "description": "An error occurred while loading the feed. Check your connection and try again.",
+    "retry": "Retry"
+  },
+  "detail": {
+    "back": "Back to jobs",
+    "companyAlt": "Company",
+    "descriptionHeading": "Description",
+    "descriptionUnavailable": "Description unavailable — check the official source for more details.",
+    "viewOnSource": "View on {source}",
+    "salaryLabel": "Salary",
+    "salaryToDiscuss": "To be discussed",
+    "salaryPer": "per {period}",
+    "period": {
+      "hour": "hour",
+      "day": "day",
+      "week": "week",
+      "month": "month",
+      "year": "year"
+    },
+    "applyOn": "Apply on {source}",
+    "apply": "Apply",
+    "save": "Save",
+    "saved": "Saved",
+    "unsaveAria": "Remove from saved",
+    "saveAria": "Save",
+    "shareAria": "Share",
+    "shareJobAria": "Share job",
+    "detailsHeading": "Details",
+    "meta": {
+      "source": "Source",
+      "reference": "Reference",
+      "category": "Category",
+      "language": "Language",
+      "postedOn": "Posted",
+      "salary": "Salary"
+    },
+    "languageValue": {
+      "fr": "French",
+      "en": "English"
+    },
+    "viaSource": "via {source}",
+    "similarHeading": "Similar jobs",
+    "notFound": {
+      "title": "This job is no longer available",
+      "description": "It may have expired or been removed by the employer. Discover other opportunities matching your profile.",
+      "cta": "See active jobs"
+    },
+    "error": {
+      "title": "Unable to load this job",
+      "description": "An error occurred. Check your connection and try again.",
+      "retry": "Retry"
+    },
+    "toast": {
+      "saved": "Job saved",
+      "unsaved": "Removed from saved",
+      "error": "Error",
+      "errorDescription": "The action could not be saved.",
+      "linkUnavailable": "Link unavailable",
+      "linkUnavailableDescription": "This job has no direct application link.",
+      "openingOn": "Opening on {source}",
+      "goodLuck": "Good luck with your application!",
+      "linkCopied": "Link copied",
+      "linkCopiedDescription": "You can now share it."
+    },
+    "share": {
+      "titleTemplate": "{title} · {company}",
+      "textTemplate": "Check out this job on GlobalEmploi: {title}",
+      "defaultCompany": "GlobalEmploi"
+    },
+    "loading": {
+      "srLabel": "Loading job"
+    }
+  },
+  "detailError": {
+    "back": "Back to jobs",
+    "title": "Unable to load this job",
+    "description": "An error occurred. Check your connection and try again.",
+    "retry": "Retry"
+  },
+  "card": {
+    "companyFallback": "Company not specified",
+    "companyAvatarAlt": "Company",
+    "saveAria": "Save this job",
+    "unsaveAria": "Remove from saved",
+    "removeAria": "Remove from saved",
+    "contractUnknown": "Contract n/a",
+    "remoteUnknown": "Mode n/a",
+    "salaryToDiscuss": "Salary to be discussed",
+    "viaSource": "via {source}"
+  },
+  "filters": {
+    "headings": {
+      "search": "Search",
+      "location": "Location",
+      "contract": "Contract type",
+      "remote": "Work mode",
+      "salary": "Annual salary",
+      "source": "Source",
+      "language": "Language",
+      "postedWithin": "Posted within"
+    },
+    "search": {
+      "placeholder": "Keywords, company…",
+      "ariaLabel": "Free-text search"
+    },
+    "salary": {
+      "sliderAriaLabel": "Annual salary range",
+      "note": "Includes jobs without a listed salary when no filter is applied.",
+      "maxPlus": "200k€+"
+    },
+    "remote": {
+      "all": "All",
+      "remote": "Remote",
+      "hybrid": "Hybrid",
+      "on_site": "On-site"
+    },
+    "contract": {
+      "full_time": "Full-time",
+      "part_time": "Part-time",
+      "contract": "Freelance",
+      "internship": "Internship",
+      "temporary": "Temporary",
+      "other": "Other"
+    },
+    "language": {
+      "fr": "French",
+      "en": "English"
+    },
+    "postedWithin": {
+      "1": "24 hours",
+      "7": "7 days",
+      "30": "30 days",
+      "all": "All jobs"
+    },
+    "chips": {
+      "queryLabel": "“{query}”",
+      "postedPrefix": "Posted · {value}",
+      "postedShort": {
+        "1": "24h",
+        "7": "7 days",
+        "30": "30 days"
+      }
+    },
+    "source": {
+      "job_bank": "Job Bank",
+      "jobicy": "Jobicy",
+      "himalayas": "Himalayas",
+      "arbeitnow": "Arbeitnow",
+      "remotive": "Remotive",
+      "remoteok": "RemoteOK",
+      "ats": "Public ATS"
+    }
+  },
+  "recommended": {
+    "eyebrow": "Recommended for you",
+    "heading": "Closest to your profile"
+  },
+  "format": {
+    "locationRemote": "Remote",
+    "locationUnknown": "Location unknown",
+    "justNow": "just now"
+  }
+}

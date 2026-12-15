@@ -1,0 +1,17 @@
+{
+  "jobs": [
+    {
+      "id": 998877,
+      "title": "Backend Engineer (Relocation)",
+      "content": "&lt;p&gt;Join &lt;strong&gt;us&lt;/strong&gt; on-site.&lt;/p&gt;",
+      "absolute_url": "https://boards.greenhouse.io/beispiel/jobs/998877",
+      "first_published": "2026-06-01T00:00:00Z",
+      "updated_at": "2026-06-02T00:00:00Z",
+      "company_name": "Beispiel GmbH",
+      "language": "en",
+      "location": { "name": "Berlin, Germany" },
+      "departments": [{ "name": "Engineering" }]
+    }
+  ],
+  "meta": { "total": 1 }
+}

@@ -1,0 +1,101 @@
+# ============================================================================
+# JobMarket — scheduled ingestion. Runs `npm run fetch:all` every 8 hours so
+# the Supabase `jobs` table stays fresh without anyone typing a command.
+#
+# Pairs with supabase/migrations/0006_schedule_prune.sql, which handles the
+# nightly hard-delete of long-expired rows DB-side. This workflow only does the
+# fetch (the staleness sweep already runs at the end of fetch:all).
+#
+# Why 8h and not less: Remotive's ToS caps polling at ~4x/day and its data is
+# ~24h delayed. 8h = 3x/day (00:00 / 08:00 / 16:00 UTC), leaving headroom under
+# that cap. The other active sources (RemoteOK, Himalayas, Jobicy) are happy at
+# this cadence too. See ARCHITECTURE.md §4.
+#
+# Required repo secrets (Settings > Secrets and variables > Actions):
+#   SUPABASE_URL                — https://<project-ref>.supabase.co
+#   SUPABASE_SERVICE_ROLE_KEY   — server-side key; bypasses RLS. NEVER expose
+#                                 this to a browser/client bundle.
+# ============================================================================
+name: Fetch jobs
+
+on:
+  schedule:
+    # Every 8 hours, on the hour, UTC. GitHub may delay scheduled runs under
+    # load — fine here, the cadence has slack and each run is idempotent.
+    - cron: "0 */8 * * *"
+  # Allow manual "Run workflow" from the Actions tab (handy for the first run).
+  workflow_dispatch:
+
+# Never let two ingestion runs overlap (a manual run during a scheduled one,
+# or a slow run bleeding into the next slot). The in-progress run wins.
+concurrency:
+  group: fetch-jobs
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    # Bounds the worst case (Himalayas paginates up to ~200 pages). A healthy
+    # run is a few minutes; this is a backstop, not a target.
+    timeout-minutes: 20
+    env:
+      JOB_STORE: supabase
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      # Rows per upsert_jobs() call. The code default is 500; this instance
+      # cancels a 500-row statement with Postgres 57014 (~15-20s in), which on
+      # 2026-08-15 failed `ats` and `himalayas` on three consecutive runs — here
+      # and locally — while every source small enough to fit ONE call (jobicy 100,
+      # arbeitnow 154) committed in the same window. Raising UPSERT_TIMEOUT_MS
+      # cannot help: the cancel is the server's statement_timeout, not ours.
+      UPSERT_BATCH_SIZE: "150"
+      # WHERE a visa-sponsored (relocation) job must physically sit to be served
+      # (ARCHITECTURE.md §4d). Set explicitly here rather than relying on the
+      # code default, so the deployed destination list is visible in the diff of
+      # whoever changes it. Remote listings are NOT affected by this.
+      AUDIENCE_SPONSOR_COUNTRIES: "CA,FR,IT,BE,AU,ES"
+      # Lean the SERVING set to the audience: drop confirmed-ineligible rows
+      # before writing (ARCHITECTURE.md §4b). The local store always keeps the
+      # full archive; only the Supabase serving set is leaned.
+      #
+      # ⚠ ONE-WAY. A row dropped here is NOT recoverable by
+      # recompute_audience_verdict — it was never stored. So turn this OFF again
+      # for the first passes after ANY change to the eligibility rule, the
+      # gazetteer, or AUDIENCE_*, and only back on once the verdicts are
+      # confirmed against real data. That is exactly what the sponsored-gate
+      # rollout did: parked off 2026-08-15 while `country` was back-filled and
+      # the verdicts were checked (ineligible 2,057 → 4,451 → 7,639 after the
+      # recompute, against a §4d forecast of ~2,366 sponsored flips), then
+      # restored here once a 6/6 clean run confirmed the numbers.
+      #
+      # Restored 2026-08-21 — the §4e rollout is COMPLETE and verified:
+      # one 6/6 clean pass with this off (so nothing was dropped unseen), then
+      # recompute_audience_verdict(...) realigned 37 rows (18 active + 19 expired).
+      # The SQL mirror and the TS rule now agree on all 12,004 stored rows —
+      # 0 mismatches, active and expired alike. Serving set 2,253 -> 1,388;
+      # physically-US rows served 482 -> 118.
+      INGEST_ELIGIBILITY_FILTER: "on"
+      # Email digests (ARCHITECTURE.md §9) run in their own daily workflow now —
+      # see .github/workflows/notify.yml.
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      # Root deps (tsx, zod, dotenv, csv-parse, iconv-lite) are all the pipeline
+      # needs; --frozen-lockfile keeps CI honest against pnpm-lock.yaml.
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Fetch all sources
+        run: pnpm run fetch:all

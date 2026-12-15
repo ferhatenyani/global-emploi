@@ -1,0 +1,24 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "plugins": [{ "name": "next" }],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "preserve",
+    "allowJs": true,
+    "noEmit": true,
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"],
+      "@jobmarket/types": ["../../packages/types/src/index.ts"],
+      "@jobmarket/types/*": ["../../packages/types/src/*"],
+      "@jobmarket/ui": ["../../packages/ui/src/index.ts"],
+      "@jobmarket/ui/*": ["../../packages/ui/src/*"],
+      "@jobmarket/mock": ["../../packages/mock/src/index.ts"],
+      "@jobmarket/mock/*": ["../../packages/mock/src/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules", ".next", "remotion-src"]
+}

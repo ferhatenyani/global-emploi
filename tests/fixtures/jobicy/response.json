@@ -1,0 +1,32 @@
+{
+  "jobCount": 2,
+  "jobs": [
+    {
+      "id": 555,
+      "url": "https://jobicy.com/jobs/555-marketing-lead",
+      "jobSlug": "555-marketing-lead",
+      "jobTitle": "Marketing Lead",
+      "companyName": "Spotly",
+      "jobIndustry": ["Marketing &amp; Sales"],
+      "jobType": ["Full-Time"],
+      "jobGeo": "Anywhere",
+      "pubDate": "2026-06-01T00:00:00Z",
+      "jobDescription": "<p>Own the funnel.</p>"
+    },
+    {
+      "id": 556,
+      "url": "https://jobicy.com/jobs/556-data-analyst",
+      "jobSlug": "556-data-analyst",
+      "jobTitle": "Data Analyst",
+      "companyName": "Quanta",
+      "jobIndustry": ["Data Science"],
+      "jobType": ["Contract"],
+      "jobGeo": "APAC, Australia",
+      "annualSalaryMin": "70000",
+      "annualSalaryMax": "90000",
+      "salaryCurrency": "USD",
+      "pubDate": "2026-05-15T00:00:00Z",
+      "jobDescription": "<p>Find the signal.</p>"
+    }
+  ]
+}

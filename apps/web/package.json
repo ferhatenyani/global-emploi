@@ -1,0 +1,49 @@
+{
+  "name": "@jobmarket/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3002",
+    "build": "next build",
+    "start": "next start -p 3002",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "render:videos": "pnpm render:rythme; pnpm render:access",
+    "render:rythme": "remotion render remotion-src/index.ts rythme public/videos/rythme.mp4 --codec h264 --crf 22 --scale 1 --pixel-format yuv420p",
+    "render:rythme:webm": "remotion render remotion-src/index.ts rythme public/videos/rythme.webm --codec vp9 --crf 32",
+    "render:access": "remotion render remotion-src/index.ts access public/videos/access.mp4 --codec h264 --crf 22 --scale 1 --pixel-format yuv420p",
+    "render:access:webm": "remotion render remotion-src/index.ts access public/videos/access.webm --codec vp9 --crf 32"
+  },
+  "dependencies": {
+    "@jobmarket/mock": "workspace:*",
+    "@jobmarket/types": "workspace:*",
+    "@jobmarket/ui": "workspace:*",
+    "@remotion/cli": "^4.0.489",
+    "@remotion/google-fonts": "^4.0.489",
+    "@remotion/player": "^4.0.489",
+    "@sentry/nextjs": "^10.71.0",
+    "@supabase/ssr": "^0.12.4",
+    "@supabase/supabase-js": "^2.112.3",
+    "lenis": "^1.1.13",
+    "lucide-react": "^1.33.0",
+    "motion": "^12.42.2",
+    "next": "^16.3.2",
+    "next-intl": "^4.13.7",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "^4.0.489",
+    "swr": "^2.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.3.2",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.10",
+    "typescript": "^5.5.0"
+  }
+}

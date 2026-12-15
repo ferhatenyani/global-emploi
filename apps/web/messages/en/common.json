@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "titleDefault": "GlobalEmploi — A remote job. From Algeria.",
+    "titleTemplate": "%s · GlobalEmploi",
+    "description": "Apply from Algeria to remote roles open to the region and to positions with visa sponsorship. Aggregated every 8 hours from 6 public boards (Remotive, RemoteOK, Himalayas, Jobicy, Arbeitnow, ATS). Email alerts the moment an offer matches your profile."
+  },
+  "languageSwitcher": {
+    "label": "Language",
+    "srLabel": "Change language",
+    "fr": "Français",
+    "en": "English",
+    "ar": "العربية"
+  },
+  "actions": {
+    "close": "Close",
+    "closeNotification": "Dismiss notification",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  }
+}

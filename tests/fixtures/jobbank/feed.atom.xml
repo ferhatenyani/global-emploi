@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+	<title><![CDATA[Available jobs - Job Bank]]></title>
+	<id>https://www.jobbank.gc.ca/jobsearch/jobSearchRSSfeed</id>
+	<link rel="self" type="application/atom+xml" href="https://www.jobbank.gc.ca/jobsearch/jobSearchRSSfeed?fglo=1&amp;sort=D"/>
+	<updated>2026-08-24T08:19:47Z</updated>
+	<author><name>Job Bank</name></author>
+	<logo>/images/sig_eng.gif</logo>
+		<entry>
+		<title type="html"><![CDATA[dental assistant]]></title>
+		<link rel="alternate" type="text/html" href="https://www.jobbank.gc.ca/jobsearch/jobposting/50143920"/>
+		<id>https://www.jobbank.gc.ca/jobsearch/jobSearchRSSfeed?id=3620572</id>
+		<updated>2026-08-24T03:51:00Z</updated>
+		<summary type="html"><![CDATA[<strong>Job number:</strong> 3620572<br /><strong>Location:</strong> Bedford (NS)  <br /><strong>Employer:</strong> Larry Uteck Dentistry<br /><strong>Salary:</strong> $30.00 hourly]]></summary>
+	</entry>
+	<entry>
+		<title type="html"><![CDATA[skin care specialist]]></title>
+		<link rel="alternate" type="text/html" href="https://www.jobbank.gc.ca/jobsearch/jobposting/50143911"/>
+		<id>https://www.jobbank.gc.ca/jobsearch/jobSearchRSSfeed?id=3653243</id>
+		<updated>2026-08-24T03:42:00Z</updated>
+		<summary type="html"><![CDATA[<strong>Job number:</strong> 3653243<br /><strong>Location:</strong> Port Hawkesbury (NS)  <br /><strong>Employer:</strong> Nani's Esthetics and Laser Center Inc.<br /><strong>Salary:</strong> $18.00 to $25.00 hourly (to be negotiated)]]></summary>
+	</entry>
+	<entry>
+		<title type="html"><![CDATA[nail care technician]]></title>
+		<link rel="alternate" type="text/html" href="https://www.jobbank.gc.ca/jobsearch/jobposting/50143909"/>
+		<id>https://www.jobbank.gc.ca/jobsearch/jobSearchRSSfeed?id=3653240</id>
+		<updated>2026-08-24T03:41:00Z</updated>
+		<summary type="html"><![CDATA[<strong>Job number:</strong> 3653240<br /><strong>Location:</strong> Port Hawkesbury (NS)  <br /><strong>Employer:</strong> Nani's Esthetics and Laser Center Inc.<br /><strong>Salary:</strong> $35,360.00 annually]]></summary>
+	</entry>
+	<entry>
+		<title type="html"><![CDATA[seafood sales manager]]></title>
+		<link rel="alternate" type="text/html" href="https://www.jobbank.gc.ca/jobsearch/jobposting/50141324"/>
+		<id>https://www.jobbank.gc.ca/jobsearch/jobSearchRSSfeed?id=3654407</id>
+		<updated>2026-08-23T18:08:00Z</updated>
+		<summary type="html"><![CDATA[<strong>Job number:</strong> 3654407<br /><strong>Location:</strong> North East Point (NS)  <br /><strong>Employer:</strong> Fishermen's Premium Atlantic Lobster Inc.<br /><strong>Salary:</strong> $1,000.00 to $2,000.00 weekly (to be negotiated)]]></summary>
+	</entry>
+	<entry>
+		<title type="html"><![CDATA[pharmacy technical assistant]]></title>
+		<link rel="alternate" type="text/html" href="https://www.jobbank.gc.ca/jobsearch/jobposting/50140785"/>
+		<id>https://www.jobbank.gc.ca/jobsearch/jobSearchRSSfeed?id=3654366</id>
+		<updated>2026-08-23T15:29:00Z</updated>
+		<summary type="html"><![CDATA[<strong>Job number:</strong> 3654366<br /><strong>Location:</strong> Témiscaming (QC)  <br /><strong>Employer:</strong> Uniprix Témiscaming<br /><strong>Salary:</strong> $2,000.00 biweekly]]></summary>
+	</entry>
+	<entry>
+		<title type="html"><![CDATA[cook, ethnic foods]]></title>
+		<link rel="alternate" type="text/html" href="https://www.jobbank.gc.ca/jobsearch/jobposting/50139288"/>
+		<id>https://www.jobbank.gc.ca/jobsearch/jobSearchRSSfeed?id=3654279</id>
+		<updated>2026-08-23T08:00:00Z</updated>
+		<summary type="html"><![CDATA[<strong>Job number:</strong> 3654279<br /><strong>Location:</strong> Scarborough (ON)  <br /><strong>Employer:</strong> ROYAL FLAVOURS<br /><strong>Salary:</strong> $4,500.00 monthly]]></summary>
+	</entry>
+	<entry>
+		<title type="html"><![CDATA[pediatrician]]></title>
+		<link rel="alternate" type="text/html" href="https://www.jobbank.gc.ca/jobsearch/jobposting/50135294"/>
+		<id>https://www.jobbank.gc.ca/jobsearch/jobSearchRSSfeed?id=3654093</id>
+		<updated>2026-08-22T09:34:00Z</updated>
+		<summary type="html"><![CDATA[<strong>Job number:</strong> 3654093<br /><strong>Location:</strong> Selkirk (MB)  <br /><strong>Employer:</strong> Easton Place Clinic<br /><strong>Salary:</strong> $250,000.00 to $350,000.00 annually (to be negotiated)]]></summary>
+	</entry>
+	<entry>
+		<title type="html"><![CDATA[assistant manager - food services]]></title>
+		<link rel="alternate" type="text/html" href="https://www.jobbank.gc.ca/jobsearch/jobposting/50143918"/>
+		<id>https://www.jobbank.gc.ca/jobsearch/jobSearchRSSfeed?id=3654493</id>
+		<updated>2026-08-24T03:50:00Z</updated>
+		<summary type="html"><![CDATA[<strong>Job number:</strong> 3654493<br /><strong>Location:</strong> Coldbrook (NS)  <br /><strong>Employer:</strong> Fen's market Inc.<br /><strong>Salary:</strong> $21.95 hourly]]></summary>
+	</entry>
+</feed>
