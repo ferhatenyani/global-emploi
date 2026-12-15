@@ -27,7 +27,7 @@
     "@supabase/supabase-js": "^2.112.3",
     "lenis": "^1.1.13",
     "lucide-react": "^1.33.0",
-    "motion": "^12.42.2",
+    "motion": "^15.0.2",
     "next": "^16.3.2",
     "next-intl": "^4.13.7",
     "react": "^19.2.0",
