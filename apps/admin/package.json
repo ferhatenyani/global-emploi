@@ -14,7 +14,7 @@
     "@jobmarket/mock": "workspace:*",
     "@jobmarket/types": "workspace:*",
     "@jobmarket/ui": "workspace:*",
-    "@sentry/nextjs": "^10.71.0",
+    "@sentry/nextjs": "^11.27.0",
     "@supabase/ssr": "^0.12.4",
     "@supabase/supabase-js": "^2.112.3",
     "lucide-react": "^1.33.0",
