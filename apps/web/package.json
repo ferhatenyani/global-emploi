@@ -23,7 +23,7 @@
     "@remotion/google-fonts": "^4.0.489",
     "@remotion/player": "^4.0.489",
     "@sentry/nextjs": "^10.71.0",
-    "@supabase/ssr": "^0.12.4",
+    "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.112.3",
     "lenis": "^1.1.13",
     "lucide-react": "^1.33.0",
