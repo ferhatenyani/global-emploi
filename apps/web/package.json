@@ -20,7 +20,7 @@
     "@jobmarket/types": "workspace:*",
     "@jobmarket/ui": "workspace:*",
     "@remotion/cli": "^4.0.489",
-    "@remotion/google-fonts": "^4.0.489",
+    "@remotion/google-fonts": "^4.0.550",
     "@remotion/player": "^4.0.489",
     "@sentry/nextjs": "^10.71.0",
     "@supabase/ssr": "^0.12.4",
